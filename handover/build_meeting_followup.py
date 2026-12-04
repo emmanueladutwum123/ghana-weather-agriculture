@@ -52,7 +52,7 @@ DOCS = {
                MOF + "2024%20Mid-Year-Policy-Review_new.pdf"),
     "MY2026": ("Ministry of Finance, 2026 Mid-Year Fiscal Policy Review",
                MOF + "2026-Mid-Year-Fiscal-Policy-Review.pdf.pdf"),
-    "TURN": ("Ministry of Finance, COCOBOD Turnaround Strategy (October 2024)",
+    "TURN": ("Ghana Cocoa Board, Turnaround Strategy Paper (cover dated June 2023; posted by the Ministry of Finance, October 2024)",
              "https://mofep.gov.gh/sites/default/files/reports/economic/Cocobod-Turnaround-Strategy.pdf"),
     "SIGA": ("State Interests and Governance Authority (SIGA), 2025 State Ownership Report",
              "https://siga.gov.gh/resource-category/state-ownership-reports/"),

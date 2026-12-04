@@ -108,7 +108,7 @@ GOV_STATEMENTS = [
     ("2021/22", "Ministry of Finance, 2023 Budget Statement", 129,
      "Fall of 34.7 percent blamed on harsh weather from November 2021 to January 2022, swollen shoot disease in the Western North and South regions, and illegal mining, logging and loss of trees.",
      "https://mofep.gov.gh/sites/default/files/budget-statements/2023-Budget-Statement-V5.pdf"),
-    ("2023/24", "Ministry of Finance, COCOBOD Turnaround Strategy (October 2024)", 40,
+    ("2023/24", "Ghana Cocoa Board, Turnaround Strategy Paper (cover dated June 2023; posted by the Ministry of Finance, October 2024)", 40,
      "Projected crop cut from 850,000 to 501,434 tonnes because of extreme weather at the start of the season, smuggling, illegal mining and swollen shoot disease.",
      "https://mofep.gov.gh/sites/default/files/reports/economic/Cocobod-Turnaround-Strategy.pdf"),
     ("2023", "Ministry of Finance, 2024 Mid-Year Fiscal Policy Review", 20,
