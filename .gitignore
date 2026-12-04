@@ -36,3 +36,5 @@ dataset/ghana_weather_agriculture_dataset/
 
 # NOAA CPC daily temperature files for the Ghana box; the script downloads them again
 data/raw/cpc_temp/
+add_sources.log
+stata/codebook_log.smcl
