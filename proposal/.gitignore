@@ -1,0 +1,9 @@
+main.log
+main.aux
+main.out
+main.blg
+main.bbl
+main.pdf
+_word.tex
+figures/*.png
+!figures/map.png

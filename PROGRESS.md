@@ -1,5 +1,17 @@
 # Progress log
 
+## 4 December 2026: rebuilt after the local folder was lost; proposal revised to Professor Mazumder's minutes
+
+The local project folder disappeared on 3 December 2026 (cause unknown; not removed by any script). The repository was cloned again from GitHub (e45d015) and everything made after that commit was rebuilt: the .venv, the census PDFs and NADMO database (src/regional_context.py), the Turnaround Strategy correction (it is a COCOBOD paper with a cover dated June 2023, posted by the Ministry of Finance in October 2024, not a Ministry of Finance document), and the Stata folder.
+
+stata/: `build_stata_data.py` writes 11 datasets with labels, value labels and sources, `add_sources.do` (notes and characteristics with the APA reference and link for every variable; not run yet because the Stata licence on this computer expired on 13 September 2026), `codebook_sources.csv`, `References.md` and a Word codebook. `references.py` is the single reference list (APA 7, same-author letters, cover-page dates), now including the smallholder sources: van Vliet et al. 2021, Tyszler et al. 2018, Smith and Sarpong 2018, Boansi et al. 2024, Agyeman-Boaten 2024 (all checked on Crossref or the PDF), the MyJoyOnline 2018 roads report, and the GSS farm-level surveys (Census of Agriculture 2017/18, GLSS 7, AHIES).
+
+Ten-year analysis file, as requested: `stata/data/capstone_area_2010_2019.dta`, six COCOBOD areas by crop years 2010/11 to 2019/20 (60 rows, no missing values), with COCOBOD purchases, GMet rainfall from MoFA (the 10 pre-2019 regions map exactly onto COCOBOD's six areas), CHIRPS crop-year rainfall, monthly average, dry months, CPC maximum and minimum temperature and heat degree days. `climate_region_2010_2019.dta` has the 2 December climate variables for all 16 regions.
+
+Short workbook: `handover/Capstone Data 2010-2020 - Emmanuel Adutwum.xlsx` (built by `handover/build_capstone_excel.py`), nine sheets with a source line each and an APA reference sheet.
+
+Proposal: `proposal/main.tex` (Springer sn-jnl, numeric citations) rewritten around the meeting minutes (small-scale farmers' incomes, poverty, credit, roads, price setting, weather), the ten-year data, a simple fixed-effects regression, and the seven sections of the Capstone 390 grading sheet. `proposal/make_assets.py` builds the figures, the descriptive table and `references.bib` (Crossref BibTeX for DOIs, proper nouns protected, APA print years); `proposal/make_word.py` makes the Word version with pandoc and APA 7 (apa.csl). Outputs in handover/: PDF, Word document and Overleaf zip. The text is an AI-assisted draft, labelled at the top of main.tex and in the Declarations; Emmanuel rewrites it and fills the `% TODO Emmanuel:` items (IRB confirmation, timeline dates, budget amounts, the model with Professor Mazumder). Due date per the grading sheet: first Friday of December (4 December 2026), 5 pm.
+
 ## 3 December 2026: climate variables by region and year
 
 Professor Mazumder asked for climate change variables by year and region: monthly average rainfall, number of dry months, maximum and minimum temperature, and the number of heat degree days. Delivered `handover/Climate Variables by Region and Year - Emmanuel Adutwum.xlsx`, built by `handover/build_climate_variables.py` from CHIRPS (rainfall) and NOAA CPC daily temperature. 16 regions, 1981 to 2025, plus the six COCOBOD purchase areas (land-area-weighted) and a region-by-month sheet to October 2026.
