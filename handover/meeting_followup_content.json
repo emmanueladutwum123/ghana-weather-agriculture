@@ -1,0 +1,1147 @@
+{
+ "docs": {
+  "AR1617": [
+   "COCOBOD, 48th Annual Report and Financial Statements 2016/17",
+   "https://cocobod.gh/resource_files/48th-annual-report-and-financial-statements-2016-2017.pdf"
+  ],
+  "AR1718": [
+   "COCOBOD, 49th Annual Report and Financial Statements 2017/18",
+   "https://cocobod.gh/resource_files/49th-annual-report-and-financial-statements-2017-2018.pdf"
+  ],
+  "AR1920": [
+   "COCOBOD, 51st Annual Report and Financial Statements 2019/20",
+   "https://cocobod.gh/resource_files/51st-annual-report-and-financial-statements-2019-2020.pdf"
+  ],
+  "AR2021": [
+   "COCOBOD, 52nd Annual Report and Financial Statements 2020/21",
+   "https://cocobod.gh/resource_files/52nd-annual-report-and-financial-statements-2020-2021.pdf"
+  ],
+  "WEB": [
+   "COCOBOD website, Regional Cocoa Purchases table",
+   "https://cocobod.gh/cocoa-purchases"
+  ],
+  "B2021": [
+   "Ministry of Finance, 2021 Budget Statement and Economic Policy",
+   "https://mofep.gov.gh/sites/default/files/budget-statements/2021-Budget-Statement_v3.pdf"
+  ],
+  "B2022": [
+   "Ministry of Finance, 2022 Budget Statement and Economic Policy",
+   "https://mofep.gov.gh/sites/default/files/budget-statements/2022_Budget_Statement_v3.pdf"
+  ],
+  "B2023": [
+   "Ministry of Finance, 2023 Budget Statement and Economic Policy",
+   "https://mofep.gov.gh/sites/default/files/budget-statements/2023-Budget-Statement-V5.pdf"
+  ],
+  "B2025": [
+   "Ministry of Finance, 2025 Budget Statement and Economic Policy",
+   "https://mofep.gov.gh/sites/default/files/budget-statements/2025-Budget-Statement-and-Economic-Policy_v5.pdf"
+  ],
+  "B2026": [
+   "Ministry of Finance, 2026 Budget Statement and Economic Policy",
+   "https://mofep.gov.gh/sites/default/files/budget-statements/2026-Budget-Statement-and-Economic-Policy.pdf"
+  ],
+  "B2027": [
+   "Ministry of Finance, 2027 Budget Statement and Economic Policy",
+   "https://mofep.gov.gh/sites/default/files/budget-statements/2027-Budget-Statement-and-Economic-Policy_.pdf"
+  ],
+  "MY2024": [
+   "Ministry of Finance, 2024 Mid-Year Fiscal Policy Review",
+   "https://mofep.gov.gh/sites/default/files/budget-statements/2024%20Mid-Year-Policy-Review_new.pdf"
+  ],
+  "MY2026": [
+   "Ministry of Finance, 2026 Mid-Year Fiscal Policy Review",
+   "https://mofep.gov.gh/sites/default/files/budget-statements/2026-Mid-Year-Fiscal-Policy-Review.pdf.pdf"
+  ],
+  "TURN": [
+   "Ministry of Finance, COCOBOD Turnaround Strategy (October 2024)",
+   "https://mofep.gov.gh/sites/default/files/reports/economic/Cocobod-Turnaround-Strategy.pdf"
+  ],
+  "SIGA": [
+   "State Interests and Governance Authority (SIGA), 2025 State Ownership Report",
+   "https://siga.gov.gh/resource-category/state-ownership-reports/"
+  ]
+ },
+ "cocoa": [
+  {
+   "year": "2016/17",
+   "tonnes": 969540,
+   "measure": "Purchases",
+   "doc": "AR1617",
+   "page": 5,
+   "wording": "Quantity Purchased (Tonnes): Cocoa (purchases) 969,540"
+  },
+  {
+   "year": "2016/17",
+   "tonnes": 969511,
+   "measure": "Purchases (regions summed)",
+   "doc": "WEB",
+   "page": null,
+   "wording": "Total column of the website table"
+  },
+  {
+   "year": "2017/18",
+   "tonnes": 904740,
+   "measure": "Purchases",
+   "doc": "AR1718",
+   "page": 6,
+   "wording": "Cocoa Purchased 904,740"
+  },
+  {
+   "year": "2017/18",
+   "tonnes": 904739,
+   "measure": "Purchases (regions summed)",
+   "doc": "WEB",
+   "page": null,
+   "wording": "Total column of the website table"
+  },
+  {
+   "year": "2018/19",
+   "tonnes": 811250,
+   "measure": "Purchases",
+   "doc": "AR1920",
+   "page": 6,
+   "wording": "Cocoa Purchased 775,488 [2019/20] 811,250 [2018/19]"
+  },
+  {
+   "year": "2018/19",
+   "tonnes": 810796,
+   "measure": "Production",
+   "doc": "B2021",
+   "page": 135,
+   "wording": "Total cocoa production for the crop year 2018/2019 was 810,796 tonnes."
+  },
+  {
+   "year": "2018/19",
+   "tonnes": 811747,
+   "measure": "Purchases (regions summed)",
+   "doc": "WEB",
+   "page": null,
+   "wording": "Total column of the website table"
+  },
+  {
+   "year": "2019/20",
+   "tonnes": 775488,
+   "measure": "Purchases",
+   "doc": "AR1920",
+   "page": 6,
+   "wording": "Cocoa Purchased 775,488"
+  },
+  {
+   "year": "2019/20",
+   "tonnes": 775488,
+   "measure": "Purchases",
+   "doc": "B2021",
+   "page": 135,
+   "wording": "During the 2019/2020 crop year which closed in September 2020, COCOBOD purchased 775,488 tonnes of cocoa."
+  },
+  {
+   "year": "2019/20",
+   "tonnes": 770694,
+   "measure": "Output",
+   "doc": "AR2021",
+   "page": 10,
+   "wording": "output increased by 36% from 770,694 to 1,047,385 tonnes"
+  },
+  {
+   "year": "2019/20",
+   "tonnes": 766977,
+   "measure": "Purchases (regions summed)",
+   "doc": "WEB",
+   "page": null,
+   "wording": "Total column of the website table"
+  },
+  {
+   "year": "2020/21",
+   "tonnes": 1047385,
+   "measure": "Output",
+   "doc": "AR2021",
+   "page": 10,
+   "wording": "output increased by 36% from 770,694 to 1,047,385 tonnes"
+  },
+  {
+   "year": "2020/21",
+   "tonnes": 1045500,
+   "measure": "Production",
+   "doc": "B2022",
+   "page": 151,
+   "wording": "In the just-ended 2020/21 season, total production reached an all-time high of 1,045,500 tonnes"
+  },
+  {
+   "year": "2021/22",
+   "tonnes": 683564,
+   "measure": "Production",
+   "doc": "B2023",
+   "page": 129,
+   "wording": "cocoa production for 2021/2022 dipped by 34.7 percent to 683,564.38 tonnes"
+  },
+  {
+   "year": "2021/22",
+   "tonnes": 683564,
+   "measure": "Production",
+   "doc": "TURN",
+   "page": 29,
+   "wording": "Production for the 2021/2022 crop year was 683,564.38 tonnes."
+  },
+  {
+   "year": "2022/23",
+   "tonnes": 656156,
+   "measure": "Production",
+   "doc": "TURN",
+   "page": 45,
+   "wording": "The production achieved for the 2022/2023 crop was 656,156 tonnes, against a target of 800,000 tonnes."
+  },
+  {
+   "year": "2023/24",
+   "tonnes": 448969,
+   "measure": "Purchases (financial year to Sept. 2024)",
+   "doc": "SIGA",
+   "page": 116,
+   "wording": "cocoa purchases increased from 448,969 tonnes in FY2024 to 597,377 tonnes in FY2025"
+  },
+  {
+   "year": "2023/24",
+   "tonnes": 501434,
+   "measure": "Projection made during the season",
+   "doc": "TURN",
+   "page": 40,
+   "wording": "COCOBOD projected a decline in crop production for 2023/2024 from 850,000 tonnes to 501,434 tonnes."
+  },
+  {
+   "year": "2024/25",
+   "tonnes": 597377,
+   "measure": "Purchases (financial year to Sept. 2025)",
+   "doc": "SIGA",
+   "page": 116,
+   "wording": "cocoa purchases increased from 448,969 tonnes in FY2024 to 597,377 tonnes in FY2025"
+  },
+  {
+   "year": "2025/26",
+   "tonnes": 771000,
+   "measure": "Production as at August 2026",
+   "doc": "B2027",
+   "page": 121,
+   "wording": "Production reached 771,000 metric tonnes as at August 2026, while cumulative purchases stood at 690,000 metric tonnes."
+  }
+ ],
+ "statements": [
+  {
+   "period": "2021/22",
+   "doc": "B2023",
+   "page": 129,
+   "text": "Fall of 34.7 percent blamed on harsh weather from November 2021 to January 2022, swollen shoot disease (CSSVD) in the Western North and South regions, and illegal mining, logging and loss of trees."
+  },
+  {
+   "period": "2017/18 to 2021/22",
+   "doc": "TURN",
+   "page": 12,
+   "text": "Western North production fell 61 percent in five years, from 209,000 tonnes in 2017/18 to 88,000 tonnes in 2021/22, in the swollen shoot hotspot area."
+  },
+  {
+   "period": "2023/24",
+   "doc": "TURN",
+   "page": 40,
+   "text": "Projected crop cut from 850,000 to 501,434 tonnes because of extreme weather at the start of the season, smuggling, illegal mining and swollen shoot disease."
+  },
+  {
+   "period": "2023 (calendar)",
+   "doc": "MY2024",
+   "page": 20,
+   "text": "Cocoa sector value added fell 0.3 percent in 2023, reflecting adverse climatic effects related to El Nino."
+  },
+  {
+   "period": "2024 (first half)",
+   "doc": "MY2024",
+   "page": 36,
+   "text": "Cocoa exports fell 47.7 percent to US$760.0 million in the first half of 2024, owing to extreme weather that hampered production and smuggling."
+  },
+  {
+   "period": "2023/24",
+   "doc": "B2025",
+   "page": 32,
+   "text": "Cocoa production dropped nearly 50 percent over three years; COCOBOD could not supply about 330 thousand tonnes of contracted cocoa in 2023/24."
+  },
+  {
+   "period": "2024 (calendar)",
+   "doc": "B2025",
+   "page": 56,
+   "text": "Cocoa sector output contracted 22.4 percent in 2024, largely reflecting adverse climatic effects related to El Nino."
+  },
+  {
+   "period": "2025 (calendar)",
+   "doc": "B2026",
+   "page": 28,
+   "text": "Cocoa production rebounded from a contraction of 21.4 percent in the first half of 2024 to growth of 2.8 percent in 2025."
+  },
+  {
+   "period": "2026 (Jan. to Mar.)",
+   "doc": "MY2026",
+   "page": 24,
+   "text": "World cocoa price fell from US$5,018 per tonne in January to US$3,241 in March 2026."
+  }
+ ],
+ "gss": [
+  {
+   "year": 2015,
+   "cocoa_ghs_m": 2493.202,
+   "status": "final",
+   "growth_pct": -8.0
+  },
+  {
+   "year": 2016,
+   "cocoa_ghs_m": 2318.27,
+   "status": "final",
+   "growth_pct": -7.0
+  },
+  {
+   "year": 2017,
+   "cocoa_ghs_m": 2531.2090000000003,
+   "status": "final",
+   "growth_pct": 9.2
+  },
+  {
+   "year": 2018,
+   "cocoa_ghs_m": 2625.415,
+   "status": "final",
+   "growth_pct": 3.7
+  },
+  {
+   "year": 2019,
+   "cocoa_ghs_m": 2768.096,
+   "status": "final",
+   "growth_pct": 5.4
+  },
+  {
+   "year": 2020,
+   "cocoa_ghs_m": 2807.0519999999997,
+   "status": "final",
+   "growth_pct": 1.4
+  },
+  {
+   "year": 2021,
+   "cocoa_ghs_m": 3098.5820000000003,
+   "status": "final",
+   "growth_pct": 10.4
+  },
+  {
+   "year": 2022,
+   "cocoa_ghs_m": 3126.7000000000003,
+   "status": "final",
+   "growth_pct": 0.9
+  },
+  {
+   "year": 2023,
+   "cocoa_ghs_m": 3116.259,
+   "status": "revised",
+   "growth_pct": -0.3
+  },
+  {
+   "year": 2024,
+   "cocoa_ghs_m": 2446.871,
+   "status": "revised",
+   "growth_pct": -21.5
+  },
+  {
+   "year": 2025,
+   "cocoa_ghs_m": 2797.937,
+   "status": "revised",
+   "growth_pct": 14.3
+  }
+ ],
+ "timeline": [
+  {
+   "date": "13 Nov 2020",
+   "area": "Africa",
+   "event": "Zambia misses a Eurobond payment and becomes Africa's first sovereign default of the COVID-19 period.",
+   "source": "Al Jazeera, 13 Nov 2020",
+   "url": "https://www.aljazeera.com/economy/2020/11/13/zambia-will-not-pay-overdue-eurobond-coupon-finance-minster-says",
+   "ghanaian": false
+  },
+  {
+   "date": "30 Mar to Apr 2020",
+   "area": "Ghana",
+   "event": "COVID-19: three-week partial lockdown of Accra, Tema, Kasoa and Kumasi. The Finance Minister later said the economy could not have withstood a longer one.",
+   "source": "Graphic Online, 13 May 2020",
+   "url": "https://www.graphic.com.gh/news/general-news/ghana-s-economy-couldn-t-withstand-partial-lockdown-beyond-three-weeks-ofori-atta.html",
+   "ghanaian": true
+  },
+  {
+   "date": "1 Jan 2021",
+   "area": "Africa",
+   "event": "Trading begins under the African Continental Free Trade Area (AfCFTA), whose secretariat is in Accra.",
+   "source": "Ghana News Agency, 5 Jan 2021",
+   "url": "https://gna.org.gh/2021/01/ghana-begins-trading-under-the-afcfta-agreement",
+   "ghanaian": true
+  },
+  {
+   "date": "2020/21 season",
+   "area": "Ghana",
+   "event": "Record cocoa crop: total production of 1,045,500 tonnes (Ministry of Finance).",
+   "source": "2022 Budget Statement, PDF page 151",
+   "url": "https://mofep.gov.gh/sites/default/files/budget-statements/2022_Budget_Statement_v3.pdf",
+   "ghanaian": true
+  },
+  {
+   "date": "Feb 2022 onward",
+   "area": "Africa",
+   "event": "Russia's invasion of Ukraine sharply raises fertilizer prices for importers such as Ghana; farmers cut use or switch crops.",
+   "source": "Voice of America, 23 Feb 2023",
+   "url": "https://www.voanews.com/a/6976103.html",
+   "ghanaian": false
+  },
+  {
+   "date": "1 Jul 2022",
+   "area": "Ghana",
+   "event": "Government turns to the IMF for a support programme.",
+   "source": "MyJoyOnline, 1 Jul 2022",
+   "url": "https://www.myjoyonline.com/imf-confirms-receipt-of-request-from-ghana-government-for-economic-support/",
+   "ghanaian": true
+  },
+  {
+   "date": "5 Dec 2022",
+   "area": "Ghana",
+   "event": "Domestic Debt Exchange Programme launched: holders invited to exchange about GH¢137 billion of domestic bonds.",
+   "source": "Ministry of Finance statement, 5 Dec 2022",
+   "url": "https://www.mofep.gov.gh/sites/default/files/basic-page/Domestic-Debt-Exchange-Launch.pdf",
+   "ghanaian": true
+  },
+  {
+   "date": "19 Dec 2022",
+   "area": "Ghana",
+   "event": "Government suspends payments on most external debt (Eurobonds, commercial loans, most bilateral debt).",
+   "source": "Ministry of Finance press release, 19 Dec 2022",
+   "url": "https://www.mofep.gov.gh/sites/default/files/news/Suspension-of-Payments-on-Selected-External-Debts-of-The-GoG.pdf",
+   "ghanaian": true
+  },
+  {
+   "date": "11 Jan 2023",
+   "area": "Ghana",
+   "event": "Inflation reaches 54.1 percent in December 2022, the highest in 22 years (Ghana Statistical Service).",
+   "source": "Ghana News Agency, 11 Jan 2023",
+   "url": "https://gna.org.gh/?p=251309",
+   "ghanaian": true
+  },
+  {
+   "date": "17 May 2023",
+   "area": "Ghana",
+   "event": "IMF Executive Board approves a 36-month Extended Credit Facility of about US$3 billion.",
+   "source": "IMF press release 23/151, posted by the Ministry of Finance",
+   "url": "https://mofep.gov.gh/sites/default/files/basic-page/IMF-Executive-Board-Approves-3-Billion-Extended.pdf",
+   "ghanaian": true
+  },
+  {
+   "date": "29 May 2023",
+   "area": "Africa",
+   "event": "Nigeria's new president ends the petrol subsidy; fuel and food prices rise.",
+   "source": "Al Jazeera, 31 May 2023",
+   "url": "https://www.aljazeera.com/news/2023/5/31/nigeria-fuel-subsidy-cut-spiralling-costs-all-you-need-to-know",
+   "ghanaian": false
+  },
+  {
+   "date": "26 Dec 2023",
+   "area": "Africa",
+   "event": "Ethiopia misses a US$33 million bond payment and becomes Africa's third default since 2020.",
+   "source": "Voice of America, 26 Dec 2023",
+   "url": "https://www.voaafrica.com/a/ethiopia-formally-defaults-on-sovereign-debt-/7412827.html",
+   "ghanaian": false
+  },
+  {
+   "date": "26 Mar 2024",
+   "area": "Africa",
+   "event": "World cocoa price passes US$10,000 per tonne for the first time after poor West African harvests.",
+   "source": "CNBC, 26 Mar 2024",
+   "url": "https://www.cnbc.com/2024/03/26/cocoa-prices-hit-10000-per-metric-ton-for-the-first-time-ever.html",
+   "ghanaian": false
+  },
+  {
+   "date": "16 Jul 2024",
+   "area": "Ghana",
+   "event": "2023/24 cocoa output is about half of the average, 429,323 tonnes near the end of the harvest (Reuters).",
+   "source": "MyJoyOnline, 16 Jul 2024",
+   "url": "https://myjoyonline.com/ghanas-cocoa-output-is-half-of-average-with-harvest-almost-complete",
+   "ghanaian": true
+  },
+  {
+   "date": "11 Sep 2024",
+   "area": "Ghana",
+   "event": "Producer price for 2024/25 set at GH¢48,000 per tonne, up 129 percent from the start of 2023/24.",
+   "source": "COCOBOD statement, 11 Sep 2024",
+   "url": "https://cocobod.gh/news/review-of-the-producer-price-of-cocoa-for-the-20242025-cocoa-season-wednesday-11th-september-2024",
+   "ghanaian": true
+  },
+  {
+   "date": "3 Oct 2024",
+   "area": "Ghana",
+   "event": "Eurobond restructuring completed: 98 percent of holders of US$13 billion exchange.",
+   "source": "Ghana News Agency, 3 Oct 2024",
+   "url": "https://gna.org.gh/2024/10/ghana-completes-external-debt-restructuring-with-eurobond-holders/",
+   "ghanaian": true
+  },
+  {
+   "date": "9 Dec 2024",
+   "area": "Ghana",
+   "event": "John Mahama declared winner of the presidential election with 56.55 percent.",
+   "source": "Graphic Online",
+   "url": "https://www.graphic.com.gh/news/politics/electoral-commission-declares-winner-of-ghanas-2024-presidential-election.html",
+   "ghanaian": true
+  },
+  {
+   "date": "29 Jan 2025",
+   "area": "Africa",
+   "event": "Mali, Burkina Faso and Niger leave ECOWAS.",
+   "source": "ECOWAS press statement, 29 Jan 2025",
+   "url": "https://www.ecowas.int/?p=110341",
+   "ghanaian": false
+  },
+  {
+   "date": "2 Apr 2025",
+   "area": "Ghana",
+   "event": "Ghana Gold Board Act, 2025 signed: GoldBod becomes the sole buyer and exporter of small-scale gold.",
+   "source": "Ghana News Agency, 8 Apr 2025",
+   "url": "https://gna.org.gh/2025/04/ghana-gold-board-the-dynamics-nuances-and-significance/",
+   "ghanaian": true
+  },
+  {
+   "date": "Apr 2025",
+   "area": "Ghana",
+   "event": "United States imposes a 10 percent tariff on imports from Ghana; Ghana seeks renewal of AGOA trade preferences.",
+   "source": "Ghana News Agency, 9 Jun 2025",
+   "url": "https://gna.org.gh/2025/06/ghana-engages-us-on-agoa-renewal-tariffs-and-trade-balance-amid-america-first-push/",
+   "ghanaian": true
+  },
+  {
+   "date": "1 Oct 2025",
+   "area": "Ghana",
+   "event": "Inflation falls to 9.4 percent in September 2025, the first single-digit rate in four years.",
+   "source": "Citi Newsroom, 1 Oct 2025",
+   "url": "https://citinewsroom.com/2025/10/inflation-falls-to-9-4-in-september-first-single-digit-in-four-years/",
+   "ghanaian": true
+  },
+  {
+   "date": "2025",
+   "area": "Ghana",
+   "event": "The cedi gains more than 40 percent against the US dollar, the strongest currency in Africa in 2025 (IMF data).",
+   "source": "allAfrica, 27 Jan 2026",
+   "url": "https://allafrica.com/stories/202601270351.html",
+   "ghanaian": false
+  },
+  {
+   "date": "17 Mar 2026",
+   "area": "Ghana",
+   "event": "Economy grew 6.0 percent in 2025 (Ghana Statistical Service).",
+   "source": "Ghana News Agency, 17 Mar 2026",
+   "url": "https://gna.org.gh/2026/03/ghanas-economy-grows-by-six-per-cent-in-2025-gss/",
+   "ghanaian": true
+  },
+  {
+   "date": "Jan to Mar 2026",
+   "area": "Ghana",
+   "event": "World cocoa price falls from US$5,018 to US$3,241 per tonne.",
+   "source": "2026 Mid-Year Fiscal Policy Review, PDF page 24",
+   "url": "https://mofep.gov.gh/sites/default/files/budget-statements/2026-Mid-Year-Fiscal-Policy-Review.pdf.pdf",
+   "ghanaian": true
+  },
+  {
+   "date": "28 Jul 2026",
+   "area": "Ghana",
+   "event": "IMF completes the sixth and final review of the US$3 billion programme (final US$371 million).",
+   "source": "Citi Newsroom, 28 Jul 2026",
+   "url": "https://www.citinewsroom.com/2026/07/imf-approves-final-review-of-ghanas-3bn-bailout-programme/",
+   "ghanaian": true
+  },
+  {
+   "date": "Aug 2026",
+   "area": "Ghana",
+   "event": "2025/26 cocoa production recovers to 771,000 tonnes.",
+   "source": "2027 Budget Statement, PDF page 121",
+   "url": "https://mofep.gov.gh/sites/default/files/budget-statements/2027-Budget-Statement-and-Economic-Policy_.pdf",
+   "ghanaian": true
+  },
+  {
+   "date": "25 Sep 2026",
+   "area": "Ghana",
+   "event": "2026/27 producer price set at GH¢42,400 per tonne under the Ghana Cocoa Board Act, 2026 (Act 1182), which gives farmers at least 70 percent of the realised FOB price.",
+   "source": "Ghana News Agency, 26 Sep 2026",
+   "url": "https://gna.org.gh/2026/09/ghana-opens-2026-27-cocoa-season-with-producer-price-of-ghc-42400-per-tonne/",
+   "ghanaian": true
+  },
+  {
+   "date": "2 Nov 2026",
+   "area": "Ghana",
+   "event": "Ghana Meteorological Agency warns of a very strong El Nino (96 percent probability for November 2026 to January 2027).",
+   "source": "Ghana News Agency, 2 Nov 2026",
+   "url": "https://gna.org.gh/2026/11/gmet-urges-ministries-to-lead-coordinated-action-against-el-nino-threat/",
+   "ghanaian": true
+  }
+ ],
+ "temp_sources": [
+  {
+   "name": "NOAA Climate Prediction Center, CPC Global Daily Temperature (main temperature data)",
+   "url": "https://psl.noaa.gov/data/gridded/data.cpc.globaltemp.html"
+  },
+  {
+   "name": "World Bank Climate Change Knowledge Portal, ERA5 hot days and CRU temperature for Ghana (cross-check)",
+   "url": "https://climateknowledgeportal.worldbank.org/country/ghana"
+  },
+  {
+   "name": "World Bank Climate Change Knowledge Portal data API, ERA5 hot days for Ghana (the file used)",
+   "url": "https://cckpapi.worldbank.org/cckp/v1/era5-x0.25_timeseries_hd35_timeseries_annual_1950-2024_mean_historical_era5_x0.25_mean/GHA?_format=json"
+  },
+  {
+   "name": "Ghana Meteorological Agency, station data request form (Ghanaian station data, requested)",
+   "url": "https://www.meteo.gov.gh/data-request/"
+  },
+  {
+   "name": "geoBoundaries, Ghana regions (16 regions)",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/GHA/ADM1/"
+  },
+  {
+   "name": "Schlenker and Roberts (2009), Nonlinear temperature effects indicate severe damages to U.S. crop yields under climate change, PNAS 106(37): 15594-15598",
+   "url": "https://doi.org/10.1073/pnas.0906865106"
+  }
+ ],
+ "region": [
+  {
+   "region": "Ahafo",
+   "tmax_9120": 31.0,
+   "tmax_1625": 32.2,
+   "hot_9120": 26.9,
+   "hot_1625": 51.9,
+   "edd_9120": 173.3,
+   "edd_1625": 253.2
+  },
+  {
+   "region": "Ashanti",
+   "tmax_9120": 30.9,
+   "tmax_1625": 32.3,
+   "hot_9120": 22.7,
+   "hot_1625": 49.1,
+   "edd_9120": 171.3,
+   "edd_1625": 263.0
+  },
+  {
+   "region": "Bono",
+   "tmax_9120": 31.3,
+   "tmax_1625": 32.4,
+   "hot_9120": 43.4,
+   "hot_1625": 75.9,
+   "edd_9120": 203.4,
+   "edd_1625": 287.8
+  },
+  {
+   "region": "Bono East",
+   "tmax_9120": 31.8,
+   "tmax_1625": 33.0,
+   "hot_9120": 57.2,
+   "hot_1625": 102.6,
+   "edd_9120": 262.4,
+   "edd_1625": 361.3
+  },
+  {
+   "region": "Central",
+   "tmax_9120": 30.3,
+   "tmax_1625": 31.3,
+   "hot_9120": 1.2,
+   "hot_1625": 1.8,
+   "edd_9120": 107.1,
+   "edd_1625": 163.4
+  },
+  {
+   "region": "Eastern",
+   "tmax_9120": 31.2,
+   "tmax_1625": 32.3,
+   "hot_9120": 17.2,
+   "hot_1625": 44.3,
+   "edd_9120": 179.1,
+   "edd_1625": 258.4
+  },
+  {
+   "region": "Greater Accra",
+   "tmax_9120": 30.9,
+   "tmax_1625": 31.7,
+   "hot_9120": 2.8,
+   "hot_1625": 10.0,
+   "edd_9120": 154.0,
+   "edd_1625": 215.9
+  },
+  {
+   "region": "North East",
+   "tmax_9120": 34.0,
+   "tmax_1625": 35.1,
+   "hot_9120": 154.2,
+   "hot_1625": 198.3,
+   "edd_9120": 530.6,
+   "edd_1625": 646.2
+  },
+  {
+   "region": "Northern",
+   "tmax_9120": 33.3,
+   "tmax_1625": 34.5,
+   "hot_9120": 130.0,
+   "hot_1625": 181.5,
+   "edd_9120": 453.2,
+   "edd_1625": 576.0
+  },
+  {
+   "region": "Oti",
+   "tmax_9120": 32.2,
+   "tmax_1625": 33.0,
+   "hot_9120": 70.4,
+   "hot_1625": 110.8,
+   "edd_9120": 288.4,
+   "edd_1625": 363.5
+  },
+  {
+   "region": "Savannah",
+   "tmax_9120": 32.7,
+   "tmax_1625": 33.9,
+   "hot_9120": 102.1,
+   "hot_1625": 161.0,
+   "edd_9120": 373.7,
+   "edd_1625": 493.8
+  },
+  {
+   "region": "Upper East",
+   "tmax_9120": 34.2,
+   "tmax_1625": 35.1,
+   "hot_9120": 161.0,
+   "hot_1625": 195.4,
+   "edd_9120": 558.7,
+   "edd_1625": 654.4
+  },
+  {
+   "region": "Upper West",
+   "tmax_9120": 33.7,
+   "tmax_1625": 34.6,
+   "hot_9120": 146.5,
+   "hot_1625": 185.0,
+   "edd_9120": 480.5,
+   "edd_1625": 569.7
+  },
+  {
+   "region": "Volta",
+   "tmax_9120": 31.3,
+   "tmax_1625": 31.9,
+   "hot_9120": 14.7,
+   "hot_1625": 28.6,
+   "edd_9120": 187.1,
+   "edd_1625": 236.0
+  },
+  {
+   "region": "Western",
+   "tmax_9120": 30.5,
+   "tmax_1625": 31.4,
+   "hot_9120": 1.1,
+   "hot_1625": 1.8,
+   "edd_9120": 113.7,
+   "edd_1625": 168.9
+  },
+  {
+   "region": "Western North",
+   "tmax_9120": 31.4,
+   "tmax_1625": 32.3,
+   "hot_9120": 20.0,
+   "hot_1625": 38.4,
+   "edd_9120": 190.6,
+   "edd_1625": 261.4
+  }
+ ],
+ "national": [
+  {
+   "year": 1981,
+   "cpc_regions_avg_tmax_mean_c": 32.09,
+   "cpc_regions_avg_hot_days_tmax_ge35": 60.38,
+   "era5_hot_days_ge35": 76.5,
+   "era5_tmax_mean_c": 32.03,
+   "cru_tmax_mean_c": 32.63
+  },
+  {
+   "year": 1982,
+   "cpc_regions_avg_tmax_mean_c": 31.49,
+   "cpc_regions_avg_hot_days_tmax_ge35": 46.06,
+   "era5_hot_days_ge35": 59.12,
+   "era5_tmax_mean_c": 31.65,
+   "cru_tmax_mean_c": 32.25
+  },
+  {
+   "year": 1983,
+   "cpc_regions_avg_tmax_mean_c": 32.38,
+   "cpc_regions_avg_hot_days_tmax_ge35": 76.31,
+   "era5_hot_days_ge35": 89.91,
+   "era5_tmax_mean_c": 32.33,
+   "cru_tmax_mean_c": 32.87
+  },
+  {
+   "year": 1984,
+   "cpc_regions_avg_tmax_mean_c": 32.39,
+   "cpc_regions_avg_hot_days_tmax_ge35": 58.44,
+   "era5_hot_days_ge35": 67.89,
+   "era5_tmax_mean_c": 32.12,
+   "cru_tmax_mean_c": 32.76
+  },
+  {
+   "year": 1985,
+   "cpc_regions_avg_tmax_mean_c": 31.87,
+   "cpc_regions_avg_hot_days_tmax_ge35": 54.75,
+   "era5_hot_days_ge35": 61.3,
+   "era5_tmax_mean_c": 31.6,
+   "cru_tmax_mean_c": 32.53
+  },
+  {
+   "year": 1986,
+   "cpc_regions_avg_tmax_mean_c": 31.83,
+   "cpc_regions_avg_hot_days_tmax_ge35": 51.94,
+   "era5_hot_days_ge35": 57.15,
+   "era5_tmax_mean_c": 31.75,
+   "cru_tmax_mean_c": 32.47
+  },
+  {
+   "year": 1987,
+   "cpc_regions_avg_tmax_mean_c": 32.68,
+   "cpc_regions_avg_hot_days_tmax_ge35": 78.56,
+   "era5_hot_days_ge35": 84.4,
+   "era5_tmax_mean_c": 32.55,
+   "cru_tmax_mean_c": 33.04
+  },
+  {
+   "year": 1988,
+   "cpc_regions_avg_tmax_mean_c": 32.04,
+   "cpc_regions_avg_hot_days_tmax_ge35": 64.69,
+   "era5_hot_days_ge35": 72.62,
+   "era5_tmax_mean_c": 31.95,
+   "cru_tmax_mean_c": 32.37
+  },
+  {
+   "year": 1989,
+   "cpc_regions_avg_tmax_mean_c": 31.98,
+   "cpc_regions_avg_hot_days_tmax_ge35": 59.25,
+   "era5_hot_days_ge35": 58.13,
+   "era5_tmax_mean_c": 31.62,
+   "cru_tmax_mean_c": 32.32
+  },
+  {
+   "year": 1990,
+   "cpc_regions_avg_tmax_mean_c": 31.97,
+   "cpc_regions_avg_hot_days_tmax_ge35": 65.69,
+   "era5_hot_days_ge35": 55.82,
+   "era5_tmax_mean_c": 31.6,
+   "cru_tmax_mean_c": 32.65
+  },
+  {
+   "year": 1991,
+   "cpc_regions_avg_tmax_mean_c": 31.59,
+   "cpc_regions_avg_hot_days_tmax_ge35": 45.25,
+   "era5_hot_days_ge35": 42.13,
+   "era5_tmax_mean_c": 31.19,
+   "cru_tmax_mean_c": 32.1
+  },
+  {
+   "year": 1992,
+   "cpc_regions_avg_tmax_mean_c": 31.77,
+   "cpc_regions_avg_hot_days_tmax_ge35": 54.56,
+   "era5_hot_days_ge35": 50.13,
+   "era5_tmax_mean_c": 31.33,
+   "cru_tmax_mean_c": 32.02
+  },
+  {
+   "year": 1993,
+   "cpc_regions_avg_tmax_mean_c": 31.71,
+   "cpc_regions_avg_hot_days_tmax_ge35": 49.25,
+   "era5_hot_days_ge35": 56.24,
+   "era5_tmax_mean_c": 31.67,
+   "cru_tmax_mean_c": 32.35
+  },
+  {
+   "year": 1994,
+   "cpc_regions_avg_tmax_mean_c": 31.83,
+   "cpc_regions_avg_hot_days_tmax_ge35": 52.56,
+   "era5_hot_days_ge35": 56.07,
+   "era5_tmax_mean_c": 31.65,
+   "cru_tmax_mean_c": 32.0
+  },
+  {
+   "year": 1995,
+   "cpc_regions_avg_tmax_mean_c": 32.49,
+   "cpc_regions_avg_hot_days_tmax_ge35": 64.44,
+   "era5_hot_days_ge35": 45.21,
+   "era5_tmax_mean_c": 31.51,
+   "cru_tmax_mean_c": 32.6
+  },
+  {
+   "year": 1996,
+   "cpc_regions_avg_tmax_mean_c": 32.27,
+   "cpc_regions_avg_hot_days_tmax_ge35": 70.25,
+   "era5_hot_days_ge35": 43.52,
+   "era5_tmax_mean_c": 31.22,
+   "cru_tmax_mean_c": 32.56
+  },
+  {
+   "year": 1997,
+   "cpc_regions_avg_tmax_mean_c": 32.07,
+   "cpc_regions_avg_hot_days_tmax_ge35": 58.62,
+   "era5_hot_days_ge35": 49.23,
+   "era5_tmax_mean_c": 31.58,
+   "cru_tmax_mean_c": 32.52
+  },
+  {
+   "year": 1998,
+   "cpc_regions_avg_tmax_mean_c": 32.04,
+   "cpc_regions_avg_hot_days_tmax_ge35": 69.62,
+   "era5_hot_days_ge35": 74.23,
+   "era5_tmax_mean_c": 32.19,
+   "cru_tmax_mean_c": 33.03
+  },
+  {
+   "year": 1999,
+   "cpc_regions_avg_tmax_mean_c": 30.65,
+   "cpc_regions_avg_hot_days_tmax_ge35": 34.5,
+   "era5_hot_days_ge35": 41.5,
+   "era5_tmax_mean_c": 31.25,
+   "cru_tmax_mean_c": 32.46
+  },
+  {
+   "year": 2000,
+   "cpc_regions_avg_tmax_mean_c": 31.03,
+   "cpc_regions_avg_hot_days_tmax_ge35": 43.81,
+   "era5_hot_days_ge35": 61.05,
+   "era5_tmax_mean_c": 31.7,
+   "cru_tmax_mean_c": 32.74
+  },
+  {
+   "year": 2001,
+   "cpc_regions_avg_tmax_mean_c": 31.49,
+   "cpc_regions_avg_hot_days_tmax_ge35": 59.31,
+   "era5_hot_days_ge35": 76.27,
+   "era5_tmax_mean_c": 31.99,
+   "cru_tmax_mean_c": 32.9
+  },
+  {
+   "year": 2002,
+   "cpc_regions_avg_tmax_mean_c": 31.24,
+   "cpc_regions_avg_hot_days_tmax_ge35": 51.0,
+   "era5_hot_days_ge35": 60.4,
+   "era5_tmax_mean_c": 31.83,
+   "cru_tmax_mean_c": 32.9
+  },
+  {
+   "year": 2003,
+   "cpc_regions_avg_tmax_mean_c": 31.69,
+   "cpc_regions_avg_hot_days_tmax_ge35": 59.88,
+   "era5_hot_days_ge35": 57.91,
+   "era5_tmax_mean_c": 31.84,
+   "cru_tmax_mean_c": 32.89
+  },
+  {
+   "year": 2004,
+   "cpc_regions_avg_tmax_mean_c": 31.39,
+   "cpc_regions_avg_hot_days_tmax_ge35": 52.38,
+   "era5_hot_days_ge35": 45.0,
+   "era5_tmax_mean_c": 31.63,
+   "cru_tmax_mean_c": 32.66
+  },
+  {
+   "year": 2005,
+   "cpc_regions_avg_tmax_mean_c": 31.73,
+   "cpc_regions_avg_hot_days_tmax_ge35": 59.31,
+   "era5_hot_days_ge35": 54.23,
+   "era5_tmax_mean_c": 31.74,
+   "cru_tmax_mean_c": 32.88
+  },
+  {
+   "year": 2006,
+   "cpc_regions_avg_tmax_mean_c": 31.94,
+   "cpc_regions_avg_hot_days_tmax_ge35": 59.5,
+   "era5_hot_days_ge35": 54.37,
+   "era5_tmax_mean_c": 31.96,
+   "cru_tmax_mean_c": 32.83
+  },
+  {
+   "year": 2007,
+   "cpc_regions_avg_tmax_mean_c": 31.53,
+   "cpc_regions_avg_hot_days_tmax_ge35": 57.56,
+   "era5_hot_days_ge35": 69.58,
+   "era5_tmax_mean_c": 32.08,
+   "cru_tmax_mean_c": 32.88
+  },
+  {
+   "year": 2008,
+   "cpc_regions_avg_tmax_mean_c": 31.53,
+   "cpc_regions_avg_hot_days_tmax_ge35": 51.88,
+   "era5_hot_days_ge35": 78.68,
+   "era5_tmax_mean_c": 32.33,
+   "cru_tmax_mean_c": 32.66
+  },
+  {
+   "year": 2009,
+   "cpc_regions_avg_tmax_mean_c": 31.99,
+   "cpc_regions_avg_hot_days_tmax_ge35": 52.38,
+   "era5_hot_days_ge35": 79.21,
+   "era5_tmax_mean_c": 32.48,
+   "cru_tmax_mean_c": 32.91
+  },
+  {
+   "year": 2010,
+   "cpc_regions_avg_tmax_mean_c": 32.42,
+   "cpc_regions_avg_hot_days_tmax_ge35": 72.25,
+   "era5_hot_days_ge35": 87.26,
+   "era5_tmax_mean_c": 32.66,
+   "cru_tmax_mean_c": 33.12
+  },
+  {
+   "year": 2011,
+   "cpc_regions_avg_tmax_mean_c": 31.72,
+   "cpc_regions_avg_hot_days_tmax_ge35": 54.25,
+   "era5_hot_days_ge35": 72.11,
+   "era5_tmax_mean_c": 32.41,
+   "cru_tmax_mean_c": 32.98
+  },
+  {
+   "year": 2012,
+   "cpc_regions_avg_tmax_mean_c": 31.77,
+   "cpc_regions_avg_hot_days_tmax_ge35": 51.06,
+   "era5_hot_days_ge35": 74.18,
+   "era5_tmax_mean_c": 32.22,
+   "cru_tmax_mean_c": 32.54
+  },
+  {
+   "year": 2013,
+   "cpc_regions_avg_tmax_mean_c": 31.82,
+   "cpc_regions_avg_hot_days_tmax_ge35": 58.12,
+   "era5_hot_days_ge35": 84.18,
+   "era5_tmax_mean_c": 32.43,
+   "cru_tmax_mean_c": 32.85
+  },
+  {
+   "year": 2014,
+   "cpc_regions_avg_tmax_mean_c": 31.66,
+   "cpc_regions_avg_hot_days_tmax_ge35": 56.31,
+   "era5_hot_days_ge35": 76.21,
+   "era5_tmax_mean_c": 32.3,
+   "cru_tmax_mean_c": 32.82
+  },
+  {
+   "year": 2015,
+   "cpc_regions_avg_tmax_mean_c": 32.14,
+   "cpc_regions_avg_hot_days_tmax_ge35": 60.25,
+   "era5_hot_days_ge35": 77.12,
+   "era5_tmax_mean_c": 32.57,
+   "cru_tmax_mean_c": 33.06
+  },
+  {
+   "year": 2016,
+   "cpc_regions_avg_tmax_mean_c": 32.73,
+   "cpc_regions_avg_hot_days_tmax_ge35": 82.38,
+   "era5_hot_days_ge35": 97.22,
+   "era5_tmax_mean_c": 32.77,
+   "cru_tmax_mean_c": 33.24
+  },
+  {
+   "year": 2017,
+   "cpc_regions_avg_tmax_mean_c": 32.7,
+   "cpc_regions_avg_hot_days_tmax_ge35": 82.44,
+   "era5_hot_days_ge35": 94.56,
+   "era5_tmax_mean_c": 32.68,
+   "cru_tmax_mean_c": 33.23
+  },
+  {
+   "year": 2018,
+   "cpc_regions_avg_tmax_mean_c": 32.55,
+   "cpc_regions_avg_hot_days_tmax_ge35": 75.25,
+   "era5_hot_days_ge35": 79.03,
+   "era5_tmax_mean_c": 32.47,
+   "cru_tmax_mean_c": 32.96
+  },
+  {
+   "year": 2019,
+   "cpc_regions_avg_tmax_mean_c": 32.84,
+   "cpc_regions_avg_hot_days_tmax_ge35": 86.75,
+   "era5_hot_days_ge35": 99.56,
+   "era5_tmax_mean_c": 32.81,
+   "cru_tmax_mean_c": 33.01
+  },
+  {
+   "year": 2020,
+   "cpc_regions_avg_tmax_mean_c": 32.95,
+   "cpc_regions_avg_hot_days_tmax_ge35": 96.62,
+   "era5_hot_days_ge35": 101.49,
+   "era5_tmax_mean_c": 32.71,
+   "cru_tmax_mean_c": 33.21
+  },
+  {
+   "year": 2021,
+   "cpc_regions_avg_tmax_mean_c": 33.24,
+   "cpc_regions_avg_hot_days_tmax_ge35": 88.94,
+   "era5_hot_days_ge35": 102.56,
+   "era5_tmax_mean_c": 32.99,
+   "cru_tmax_mean_c": 33.49
+  },
+  {
+   "year": 2022,
+   "cpc_regions_avg_tmax_mean_c": 32.57,
+   "cpc_regions_avg_hot_days_tmax_ge35": 76.12,
+   "era5_hot_days_ge35": 75.07,
+   "era5_tmax_mean_c": 32.16,
+   "cru_tmax_mean_c": 32.81
+  },
+  {
+   "year": 2023,
+   "cpc_regions_avg_tmax_mean_c": 33.1,
+   "cpc_regions_avg_hot_days_tmax_ge35": 87.94,
+   "era5_hot_days_ge35": 96.33,
+   "era5_tmax_mean_c": 32.83,
+   "cru_tmax_mean_c": 33.49
+  },
+  {
+   "year": 2024,
+   "cpc_regions_avg_tmax_mean_c": 33.53,
+   "cpc_regions_avg_hot_days_tmax_ge35": 118.19,
+   "era5_hot_days_ge35": 109.42,
+   "era5_tmax_mean_c": 33.09,
+   "cru_tmax_mean_c": 33.49
+  },
+  {
+   "year": 2025,
+   "cpc_regions_avg_tmax_mean_c": 33.12,
+   "cpc_regions_avg_hot_days_tmax_ge35": 103.12,
+   "era5_hot_days_ge35": null,
+   "era5_tmax_mean_c": null,
+   "cru_tmax_mean_c": null
+  }
+ ],
+ "corr": {
+  "cpc_regions_avg_tmax_mean_c": {
+   "cpc_regions_avg_tmax_mean_c": 1.0,
+   "era5_tmax_mean_c": 0.7,
+   "cru_tmax_mean_c": 0.62,
+   "cpc_regions_avg_hot_days_tmax_ge35": 0.93,
+   "era5_hot_days_ge35": 0.71
+  },
+  "era5_tmax_mean_c": {
+   "cpc_regions_avg_tmax_mean_c": 0.7,
+   "era5_tmax_mean_c": 1.0,
+   "cru_tmax_mean_c": 0.85,
+   "cpc_regions_avg_hot_days_tmax_ge35": 0.72,
+   "era5_hot_days_ge35": 0.96
+  },
+  "cru_tmax_mean_c": {
+   "cpc_regions_avg_tmax_mean_c": 0.62,
+   "era5_tmax_mean_c": 0.85,
+   "cru_tmax_mean_c": 1.0,
+   "cpc_regions_avg_hot_days_tmax_ge35": 0.72,
+   "era5_hot_days_ge35": 0.78
+  },
+  "cpc_regions_avg_hot_days_tmax_ge35": {
+   "cpc_regions_avg_tmax_mean_c": 0.93,
+   "era5_tmax_mean_c": 0.72,
+   "cru_tmax_mean_c": 0.72,
+   "cpc_regions_avg_hot_days_tmax_ge35": 1.0,
+   "era5_hot_days_ge35": 0.77
+  },
+  "era5_hot_days_ge35": {
+   "cpc_regions_avg_tmax_mean_c": 0.71,
+   "era5_tmax_mean_c": 0.96,
+   "cru_tmax_mean_c": 0.78,
+   "cpc_regions_avg_hot_days_tmax_ge35": 0.77,
+   "era5_hot_days_ge35": 1.0
+  }
+ }
+}

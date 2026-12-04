@@ -1,5 +1,57 @@
 # Progress log
 
+## 3 December 2026: climate variables by region and year
+
+Professor Mazumder asked for climate change variables by year and region: monthly average rainfall, number of dry months, maximum and minimum temperature, and the number of heat degree days. Delivered `handover/Climate Variables by Region and Year - Emmanuel Adutwum.xlsx`, built by `handover/build_climate_variables.py` from CHIRPS (rainfall) and NOAA CPC daily temperature. 16 regions, 1981 to 2025, plus the six COCOBOD purchase areas (land-area-weighted) and a region-by-month sheet to October 2026.
+
+Definitions chosen (stated in the workbook): a dry month has under 100 mm of rain, the cocoa threshold of Wood and Lass (2001) as used by Schroth et al. (2017, Mitigation and Adaptation Strategies for Global Change 22(6): 903-927, checked on Crossref); under 50 mm is given as a stricter count; also the longest run of dry months and dry months from November to March (the dry season crosses the new year). Monthly average rainfall = annual total / 12. Heat degree days = degree days above 30 C (Schlenker and Roberts 2009), the same measure as the 26 November temperature work. 2023 minimum-based values stay blank; 2022 and 2024 marked caution. GMet rainfall is annual only, so dry months cannot be counted from Ghanaian data until GMet station data arrive. Not committed yet.
+
+## 1 December 2026: Professor Mazumder's 30 November requests
+
+She asked (keep the rainfall data as it is) for: (1) news on drought and other climate effects on agriculture and cocoa in Ghana, with key quotes, the drought years, and a government database of disasters; (2) the cocoa harvest timeline; (3) the regions of Ghana against what we have, whether all cocoa regions are covered, and a map; (4) a list of papers on climate change and agriculture (cocoa, Ghana, Africa, world); (5) sources for regional demographic variables (population, cocoa land against total land, ethnicity, poverty, education, income); (6) government cocoa programmes with policy details.
+
+Delivered in `handover/`: "Climate, Cocoa and Regions - Emmanuel Adutwum.docx" and ".xlsx" and "Cocoa Regions Map - Emmanuel Adutwum.png", built by `handover/build_climate_cocoa_regions.py` from `handover/climate_cocoa_regions_content.py` (quotes, lists, links) and the new `src/regional_context.py` (census and NADMO files). 15 news quotes copied word for word (12 Ghanaian outlets or institutions); 27 papers checked against Crossref; census values for 16 regions; 15 programmes. All links opened 1 December 2026.
+
+Findings worth remembering. COCOBOD's regional purchases table has six usable columns, not seven: its "Western North" column is the whole pre-2019 Western Region and "Western South" is empty, so weather must be averaged to six areas (Western + Western North; Ashanti; Bono + Bono East + Ahafo; Eastern; Central; Volta, with Oti assumed inside Volta, to confirm with COCOBOD). Western + Western North were 52 percent of purchases in 2010/11 to 2019/20. NADMO's DesInventar database is the government disaster database (80 drought records, none for 2024). The driest cocoa-region years in CHIRPS are 1983, 2013, 2015 and 1998, which match the 1982/83 and 2015/16 droughts in the news. The government's February 2026 press release gives actual 2023/24 production of 432,145 t. No Ghanaian source publishes cocoa area by region (MoFA has 1,913 thousand ha nationally for 2021); GSS poverty report PDFs moved when its site was rebuilt, so poverty and income are given as sources only. Not committed yet.
+
+## 29 November 2026: weather workbook for Professor Mazumder
+
+Delivered `handover/Weather by Region - Rainfall and Temperature - Emmanuel Adutwum.xlsx`, built by `handover/build_weather_workbook.py`, in the same layout as the production workbook, with a source line on every sheet and a Sources sheet (website, direct link, how to download). Rainfall: GMet annual rainfall for the 10 pre-2019 regions, 2009 to 2021, as printed in MoFA Facts and Figures Table 2.9 (the only Ghanaian regional rainfall table online; all four editions agree; Central 2020 printed as 30 mm left blank), and CHIRPS for the 16 regions, 1981 to 2025 annual and monthly to October 2026. Temperature: NOAA CPC, 16 regions, 1981 to 2025 (2023 minimum-based values blank, see 26 November). GMet and CHIRPS agree in level (GMet 0.77 to 1.03 times CHIRPS) but year to year only in some regions (correlation 0.82 Western, -0.25 Brong Ahafo; Brong Ahafo 2013 is 1,814 mm in GMet and 902 mm in CHIRPS, checked against the PDF). All links tested 29 November 2026 except the World Bank portal page, which refuses automated requests.
+
+## 26 November 2026: Professor Mazumder's 25 November requests, temperature finished
+
+Temperature by region and year is done from NOAA CPC daily maximum and minimum (`src/weather_temperature_region.py`), 16 regions, 1981 to 2025. NASA POWER was dropped for temperature (see `data/README.md`).
+
+Checked against ERA5 and CRU national series: the daily maximum agrees (correlation 0.70 with ERA5 and 0.62 with CRU; trend 0.20 C per decade, same as CRU). The daily minimum is wrong in 2023 (grid cells along the Togo border and in the north 10 to 17 C below normal for months; CRU shows 2023 slightly warm). Every 2023 measure that uses the minimum, extreme degree days included, is left missing; 2022 and 2024 read 0.6 to 0.7 C low and are kept with `tmin_quality = caution` (about 4 percent lower extreme degree days).
+
+Delivered in `handover/`: "Cocoa Production, Timeline and Temperature - Emmanuel Adutwum.xlsx" (built by `handover/build_meeting_followup.py`) and "Meeting Follow-up - Emmanuel Adutwum.docx" (built by `handover/build_meeting_followup_doc.js` with the docx npm package). Not committed yet.
+
+## 19 November 2026: Professor Mazumder's request (one variable, and papers)
+
+She asked for one variable, production across regions and time for Ghana (or across countries over time if that is too hard), and two or three papers on the research question.
+
+Findings: the only public region-by-year production series for Ghana is COCOBOD cocoa purchases, 1969/70 to 2019/20. No Ghanaian institution publishes production by month. MoFA gives other crops nationally, or by region only as top-five three-year averages (Facts and Figures 2024, on srid.mofa.gov.gh); its open data page (srid.mofa.gov.gh/datasets) has national cropped area 2019 to 2023 only.
+
+Delivered in `handover/`: "Crop Production by Region and Country - Emmanuel Adutwum.xlsx" (COCOBOD by region with a chart; FAOSTAT production of 7 crops in 16 West African countries, 1961 to 2024, with flags), built and checked by `handover/build_production_workbook.py`; and "Production Data and Related Research - Emmanuel Adutwum.docx" with seven papers, each checked against Crossref and its abstract (Albright et al. 2026 PNAS; Schlenker and Lobell 2010; Dell, Jones and Olken 2014; Schroth et al. 2016; Laderach et al. 2013; Asante and Amuakwa-Mensah 2015; Asitoakor et al. 2022).
+
+
+## 18 November 2026 (later): Ghanaian sources first
+
+Emmanuel reported that Professor Mazumder wants the sources to be Ghanaian. Decision (Emmanuel, 18 November 2026): Ghanaian institutions are the main data; international sources stay as clearly labelled supplementary series until Ghana Meteorological Agency (GMet) station data is obtained.
+
+Checked what each Ghanaian institution publishes (details in `data/README.md`, "Source policy"):
+
+1. COCOBOD: added. `src/outcome_cocobod.py` downloads regional cocoa purchases for 50 crop years (1969/70 to 2019/20; regions sum to the total in every year) and reads producer price, purchases and achieved FOB price from the 2012/13 to 2020/21 annual reports (36 values read; the 2018/19 and 2020/21 layouts could not be read and are left missing). COCOBOD is now the main cocoa production series; FAOSTAT differs from it by up to 32 percent in some years.
+2. GMet: no download. Draft entries for its online request form are in `letters/gmet_data_request.md`. Emmanuel to submit.
+3. data.gov.gh: not responding.
+
+Outputs updated: `handover/cocoa_weather_climate_dataset.xlsx` now lists Ghanaian sheets first (GH_) and international ones as SUPP_; the full dataset's Sources sheet has an origin column; the COCOBOD letter now names GMet as the weather source.
+
+Word document for Professor Mazumder: `handover/Capstone Data Sources - Emmanuel Adutwum.docx`. It describes the topic, names the 20 variables, and gives each one's website, search steps and direct download link (all 38 links tested 18 November 2026). The ChatGPT handover files were removed at Emmanuel's request.
+
+Not yet done: COCOBOD series are not in the merged panels yet (they are crop-year data; add to the annual panel in Phase 2).
+
+
 ## 18 November 2026: Phase 1 complete, dataset packaged
 
 CHIRPS v2.0 download finished: 550 months (January 1981 to October 2026), 16 regions, no missing month. Panels rebuilt with CHIRPS rainfall.
