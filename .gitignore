@@ -8,11 +8,16 @@ __pycache__/
 data/raw/chirps_v2/
 data/raw/chirps_run.log
 
-# Raw files from sources with no stated reuse licence (BoG, GSS, MoFA).
+# Raw files from sources with no stated reuse licence (BoG, GSS, MoFA, COCOBOD).
 # The scripts download them; the cleaned series are committed.
 data/raw/bog/
 data/raw/gss/
 data/raw/mofa/
+data/raw/cocobod/
+data/raw/gss_census/
+
+# NADMO disaster database export (12 MB); src/regional_context.py downloads it again
+data/raw/desinventar/
 
 # LaTeX build files
 paper/*.aux
@@ -28,3 +33,6 @@ paper/*.synctex.gz
 # Excel lock files and unpacked copies of the packaged dataset
 ~$*
 dataset/ghana_weather_agriculture_dataset/
+
+# NOAA CPC daily temperature files for the Ghana box; the script downloads them again
+data/raw/cpc_temp/

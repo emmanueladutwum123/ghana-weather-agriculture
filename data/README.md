@@ -4,11 +4,22 @@ This folder holds every series used in the project. `src/run_all.py` rebuilds al
 
 `raw/` holds files exactly as downloaded. Nothing in `raw/` is edited by hand. `raw/MANIFEST.csv` lists each raw file with its URL, download time (UTC), size and SHA-256 hash. `clean/` holds the series after the cleaning steps described below. `panel/` holds the merged panels.
 
-All downloads in this version were made on 11 November 2026 (UTC). The exact time of each file is in `raw/MANIFEST.csv`.
+Most downloads in this version were made on 11 November 2026 (UTC); the CHIRPS download was completed and the COCOBOD files were downloaded on 18 November 2026. The exact time of each file is in `raw/MANIFEST.csv`.
 
 Some raw files are not in the repository. CHIRPS rasters are too large (about 2.4 GB). Files from the Bank of Ghana, the Ghana Statistical Service and the Ministry of Food and Agriculture are left out because none of the three websites states a reuse licence. The scripts download all of these files again. The cleaned series from these sources are committed. Whether that is acceptable is an open question for the author; see "Open questions" at the end.
 
 No value in any file has been estimated, interpolated or filled in. A missing month stays missing.
+
+## Source policy: Ghanaian sources first (decided 18 November 2026)
+
+The main data come from Ghanaian institutions: the Ghana Cocoa Board (COCOBOD), the Bank of Ghana, the Ghana Statistical Service, the Ministry of Food and Agriculture (SRID) and the Ghana Meteorological Agency (GMet, through MoFA's publications). International sources (CHIRPS, NASA POWER, CRU, NOAA, FAOSTAT, World Bank, Eurostat, WFP, geoBoundaries) are kept as supplementary series, labelled as such in `dataset/` and `handover/`. They are used for comparison, and for monthly weather until GMet station data is obtained, because no Ghanaian institution publishes monthly weather data for download.
+
+What each Ghanaian institution offers, checked 18 November 2026:
+
+1. COCOBOD: regional cocoa purchases by crop year, 1969/70 to 2019/20 (website table), and annual reports 2012/13 to 2020/21 with producer price, purchases and achieved FOB price. Downloaded; see "COCOBOD" below. Purchases since 2020/21 and weekly or district data are not published (request letter in `letters/`).
+2. GMet: no data download. Station data is requested through the online form at https://www.meteo.gov.gh/data-request/ (draft entries in `letters/gmet_data_request.md`; not yet submitted). GMet's State of the Climate reports (2022, 2025) and Ghana Climate Atlas summary (March 2026) give national and station figures as charts and maps, not tables. Annual station rainfall by region, 2009 to 2021, is printed in MoFA's Facts and Figures (Table 2.9) and is in the dataset.
+3. Ghana Open Data Initiative (data.gov.gh): not usable. On 18 November 2026 the HTTPS site did not respond and the HTTP site showed only a default web-server page.
+4. Bank of Ghana, Ghana Statistical Service, MoFA: as below.
 
 ---
 
@@ -117,6 +128,20 @@ Clean files: `clean/mofa_production_area_by_edition.csv`, `clean/mofa_regional_r
 
 Known problems. These four editions are the only ones on the MoFA website; nothing after 2021 is posted. The reports do not contain a complete regional or district production panel: district tables list only the ten highest-yielding districts per crop, and regional figures are top-five shares. A full district panel has to be requested (see `letters/`). MoFA revises earlier years between editions; for example, 2019 maize is 2,852,020 t in the 2019 edition and 2,911,884 t in the 2020 and 2021 editions. Every edition's value is kept, tagged by edition. Five table rows could not be read cleanly and are left missing rather than typed in: the 2018 edition's cassava row (wrapped across lines in the PDF), and oil palm rows that have nine numbers for ten years. Table 2.9 in the 2020 and 2021 editions prints Central Region rainfall for 2020 as 30 mm, which cannot be right for an annual total; it is kept as printed and flagged.
 
+### COCOBOD: regional cocoa purchases and annual report figures
+
+Source: Ghana Cocoa Board (COCOBOD).
+URLs: https://cocobod.gh/cocoa-purchases (Regional Cocoa Purchases table); annual reports at https://cocobod.gh/resources/annual-report (PDFs under https://cocobod.gh/resource_files/).
+Script: `src/outcome_cocobod.py`.
+Coverage: purchases by region for 50 crop years, 1969/70 to 2019/20 (1976/77 is not in the table). Annual report highlights for the 2012/13, 2014/15 to 2020/21 reports (the 2013/14 report is not on the website).
+Unit: tonnes; producer price in GH cedi per tonne (main crop); achieved FOB price in US$ per tonne.
+Frequency: crop year (October to September).
+Clean files: `clean/cocobod_regional_purchases.csv` (long: crop_year, region, tonnes), `clean/cocobod_annual_report_highlights.csv` (report, crop_year, item, value, source_line).
+
+Known problems. COCOBOD's table labels the old Western Region column "Western North" in every year, including decades before the 2018 split; "Western South" is N/A throughout. The labels are kept as published. The regions sum to the published total in all 50 years. Purchases are graded and sealed cocoa bought from farmers, COCOBOD's measure of production; beans smuggled out of Ghana are not counted. COCOBOD revises its own figures: 2019/20 purchases are 775,488 t in the 2019/20 report's highlights, 770,694 t in the same report's text and 766,977 t on the website; 2016/17 FOB is US$2,912.43 in the 2016/17 report and US$2,678 in the 2017/18 report. Each report's values are kept, tagged by report. The 2018/19 and 2020/21 reports lay out the highlights so that the code could not read them; those values are left missing, not typed in.
+
+Comparison with FAOSTAT (calendar year against the crop year ending in it): FAOSTAT is within 0.1 percent of COCOBOD in 13 of 50 years, and differs by up to 32 percent in others (2011: FAOSTAT 700,020 t; COCOBOD 2010/11 1,024,553 t). FAOSTAT repeats 858,720 t for 2014, 2015 and 2016. COCOBOD is the main cocoa production series.
+
 ### Cocoa and grain prices
 
 World Bank Commodity Price Data (Pink Sheet). URL found each run from https://www.worldbank.org/en/research/commodity-markets (this run: release of 3 November 2026). Script `src/prices_worldbank.py`. Monthly, January 1960 to October 2026. Cocoa in US$ per kg (the World Bank's cocoa price is the ICCO daily price average), maize in US$ per tonne, Thai 5% rice in US$ per tonne. Licence CC BY 4.0; raw file committed. Clean file `clean/worldbank_prices_monthly.csv`. The original `get_data.py` pointed to the January 2025 file; the script now finds the current link.
@@ -168,6 +193,19 @@ Licence: CC BY 4.0.
 
 Known problems. Only the national average. The API returned empty results for every sub-national code format tried, so regional CRU series were not obtained.
 
+### NOAA CPC daily temperature, regional averages and extreme heat
+
+Source: NOAA Climate Prediction Center, CPC Global Daily Temperature (daily maximum and minimum, 0.5 degree grid, 1979 onward), read through the NOAA PSL OPeNDAP server.
+URLs: dataset page https://psl.noaa.gov/data/gridded/data.cpc.globaltemp.html; files https://psl.noaa.gov/thredds/dodsC/Datasets/cpc_global_temp/{tmax,tmin}.{year}.nc
+Script: `src/weather_temperature_region.py`.
+Coverage: 1981 to 2025 (complete calendar years), 16 regions.
+Unit: deg C; counts of days; degree days.
+Clean files: `clean/temperature_region_daily.csv.gz` (region by day), `clean/temperature_region_annual.csv` (region by year: mean, mean daily maximum and minimum, hottest day, days with maximum of 35 C or more and 40 C or more, nights with minimum of 25 C or more, extreme degree days above 30 C, growing degree days 10 to 30 C, anomaly of mean daily maximum against 1991 to 2020, days with no data).
+Method: regional value is the area-weighted mean of the grid cells overlapping the region (geoBoundaries ADM1). Degree days use the single-sine method between daily minimum and maximum, as in Schlenker and Roberts (2009, PNAS 106(37), 15594-15598); the 30 C threshold is theirs for maize and is used for all regions.
+Why this source. CPC is built from daily station reports on the WMO Global Telecommunication System, which include GMet's synoptic stations, so it is the closest public substitute for GMet station data. A first version used NASA POWER daily temperature (MERRA-2); it was dropped because its national daily maximum had a correlation of 0.26 with CRU's station-based maximum over 1981 to 2024 and its hot-day count a correlation of 0.04 with ERA5's, and it showed daytime heat falling after 2000 while CRU and ERA5 show it rising. The NASA POWER point temperatures in `clean/nasa_power_site_monthly.csv` likely share this problem; use them for temperature with caution.
+
+Known problems. CPC interpolates between stations, and West Africa has few stations reporting daily, so a cell far from a station is less reliable. Grid cells over the sea have no values and are left out. Comparison with ERA5 and CRU national series (World Bank CCKP), 1981 to 2024: the unweighted average of the 16 regions' mean daily maximum correlates 0.70 with ERA5 and 0.62 with CRU year to year, and trends at 0.20 C per decade (CRU 0.20, ERA5 0.27); the hot-day count (35 C) correlates 0.71 with ERA5's. Daily minimum temperature fails in 2023: grid cells along the Togo border and in the north read 10 to 17 C below normal for months (Oti a flat 15 C from June to November), the regional average is 2.2 C below its 1991-2020 normal while CRU is 0.4 C above. Every 2023 measure that uses the minimum (tmin_mean_c, tmean_c, warm_nights_tmin_ge25, edd_above30, gdd_10_30) is left missing in both clean files; nothing is filled. In 2022 and 2024 CPC minimum reads 0.6 to 0.7 C below CRU (0.4 C or less before 2022); kept, with tmin_quality = caution. A minimum 0.7 C too low lowers edd_above30 by about 4 percent. Columns from the daily maximum are complete for every year. The CPC files have no value on 24 days, all in 1981 to 1992 (1981: 2, 1983: 5, 1984: 1, 1985: 10, 1986: 5, 1992: 1), for every region at once; hot-day counts in those years can be slightly low. Clean annual file also has `tmin_quality` (ok, caution, removed).
+
 ### Nino 3.4 index
 
 Source: NOAA Climate Prediction Center. Public domain.
@@ -186,6 +224,14 @@ Licence: CC BY-SA 2.0. Committed.
 Script: `src/boundaries.py`.
 
 ---
+
+## Regional context and disaster records (added 1 December 2026)
+
+`src/regional_context.py` writes two files.
+
+`data/clean/census2021_region.csv`: one row for Ghana and one for each of the 16 regions, from the Ghana Statistical Service 2021 Population and Housing Census General Report: population and urban population (Vol. 3C, Tables 5.1 and 5.2), Ghanaians by major ethnic group (Vol. 3C, Table 5.5, nine groups), literacy of people aged 6 and older (Vol. 3D, Table 5.1), the share with tertiary education among people aged 3 and older who have ever attended school (Vol. 3D, Table 5.15; tertiary = HND, postgraduate certificate or diploma, bachelor's, master's, doctorate) and employment by industry for people aged 15 and older (Vol. 3E, Table 5.11). Values are read from the PDF tables with `pdftotext -layout`; every share is a ratio of two counts printed in the same table. The script stops unless the regions add up to the printed national total for population, urban population, employed population and Ghanaians. The PDFs are in `data/raw/gss_census/` (not committed: GSS states no reuse licence).
+
+`data/clean/nadmo_desinventar_drought_pest.csv`: every record coded DROUGHT (80) or PEST AND INSECT INFESTATION (59) in NADMO's disaster database (DesInventar Ghana, https://www.desinventar.net/DesInventar/profiletab.jsp?countrycode=gha), with region, district, date, people affected, houses damaged, crop hectares damaged, loss in cedis and NADMO's comment, as entered. Known problems: records start in earnest in 2017; there is no drought record for 2024 even though the June to August 2024 dry spell affected eight regions; some records are miscoded (serial 1110, coded drought, describes a school roof blown off). Counts reflect how district offices report, not only drought.
 
 ## Panels
 
@@ -213,9 +259,9 @@ Values are exactly those in `panel/`; the script stops if any column lacks a cod
 
 FAO GIEWS Food Price Monitoring and Analysis tool (https://fpma.fao.org/giews/fpmat4/). It is a JavaScript application; no documented public data API was found. Its Ghana price series overlap the WFP and MoFA prices.
 
-Ghana Meteorological Agency station data. GMet has an online data request form at https://www.meteo.gov.gh/data-request/ with a sector option for academia and research. The page does not state fees. No request has been submitted.
+Ghana Meteorological Agency station data. GMet has an online data request form at https://www.meteo.gov.gh/data-request/ with a sector option for academia and research. The page does not state fees. The entries for the form are drafted in `letters/gmet_data_request.md`; the request has not been submitted yet.
 
-COCOBOD weekly purchases and district production. Not published. A draft request letter is in `letters/`.
+COCOBOD weekly purchases, purchases since 2020/21 and district production. Not published. A draft request letter is in `letters/`.
 
 MoFA SRID district production. Not published as a complete panel. A draft request letter is in `letters/`.
 

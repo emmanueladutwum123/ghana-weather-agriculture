@@ -1,0 +1,140 @@
+serial,event,region,district,year,month,day,place,deaths,people_affected,houses_destroyed,houses_damaged,crop_hectares_damaged,loss_ghs,source,comment
+1110,DROUGHT,Ashanti,Bekwai Municipal,2017,4,17,A.M.E. Zion Adjamesu,0,0,0,0,0,0,NADMO,A.M.E. Zion school ripped off. Total number Of peOple affected is 117. 59 males and 58 females
+2482,DROUGHT,Upper East,Builsa South,2017,8,0,BAWKU WEST,0,0,0,787,0,0,NADMO,
+2322,DROUGHT,Northern,Chereponi,2019,5,15,Wiae,0,0,0,0,0,0,Nadmo,
+2326,DROUGHT,Northern,Tatale/Sanguli,2019,5,19,Tasando,0,0,0,0,0,0,Nadmo,
+2601,DROUGHT,Brong Ahafo,Sunyani Municipal,2019,7,20,,0,0,0,3,0,0,Nadmo,
+2315,DROUGHT,Northern,Bunkpurugu Yonyo,2019,7,24,Yunyoo,0,0,0,0,0,0,Nadmo,
+2313,DROUGHT,Northern,Bunkpurugu Yonyo,2019,7,12,Binkura,0,0,0,0,0,0,Nadmo,
+2314,DROUGHT,Northern,Bunkpurugu Yonyo,2019,7,16,Tinpaat,0,0,0,0,0,0,Nadmo,
+2320,DROUGHT,Northern,Chereponi,2019,7,14,Kpani,0,0,0,0,0,0,Nadmo,
+2321,DROUGHT,Northern,Chereponi,2019,7,23,Yorgu,0,0,0,0,0,0,Nadmo,
+2327,DROUGHT,Northern,Tatale/Sanguli,2019,7,26,Dabolto,0,0,0,0,0,0,Nadmo,
+2317,DROUGHT,Northern,Nanumba South,2019,8,12,Akonsiya,0,0,0,0,0,0,Nadmo,
+2316,DROUGHT,Northern,Nanumba South,2019,8,4,Lahito,0,0,0,0,0,0,Nadmo,
+2318,DROUGHT,Northern,Gushiegu Municipal,2019,8,10,Kasali,0,0,0,0,0,0,Nadmo,
+2325,DROUGHT,Northern,Sawla/Tuna/Kalba,2019,8,2,Sawla,0,0,0,0,0,0,Nadmo,
+2319,DROUGHT,Northern,Gushiegu Municipal,2019,8,19,Gingban,0,0,0,0,0,0,Nadmo,
+2748,DROUGHT,Eastern,Kwaebibirem Municipal,2020,1,5,"KADE, PREMKESE, ANWHEAM",0,0,0,3,0,0,NADMO,
+3506,DROUGHT,Central,Gomoa East,2020,8,31,POTSIN &amp; MAMPONG,0,0,0,0,0,0,NADMO,
+3723,DROUGHT,Volta,Akatsi South,2020,8,13,AKATSI,0,0,0,0,248,0,NADMO,
+4449,DROUGHT,Volta,Ketu North Municipal,2020,10,15,KLENORMADI,0,0,0,50,0,0,NADMO,243 HECTARES OF FARM
+4458,DROUGHT,Volta,Ketu North Municipal,2020,10,30,DEKPOR,0,0,0,6,0,0,NADMO,EIGHT HECTARES OF LAND WAS ALSO AFFECTED
+4484,DROUGHT,Central,Upper Denkyira East,2020,11,26,ABANKESSIASO,0,0,0,6,0,0,NADMO,
+6190,DROUGHT,Northern,Tatale/Sanguli,2021,4,30,"TATINDO, YAPULI, BINATABE, NACHAMBA",0,0,0,0,16,0,NADMO,
+6189,DROUGHT,Northern,Tolon,2021,5,4,"TALI, DABOGSHEE, ZAGUA",0,0,0,0,14,0,NADMO,
+6188,DROUGHT,Northern,Kpandai,2021,5,29,"DUBONA, BADULI, CHALATOR",0,0,0,0,17,0,NADMO,
+6187,DROUGHT,Northern,Mion,2021,6,27,"KPABIA, MBATINGA, PALARI, JIMLI",0,0,0,0,13,0,NADMO,
+6597,DROUGHT,Northern,Nanumba North Municipal,2022,2,6,SHIHINI,0,0,0,0,12,0,NADMO,
+6600,DROUGHT,Northern,Karaga,2022,2,6,PISHEGU,0,0,0,0,7,0,NADMO,
+6599,DROUGHT,Northern,Nanumba North Municipal,2022,2,4,KABULYA,0,0,0,0,8,0,NADMO,
+6602,DROUGHT,Northern,Karaga,2022,4,21,NYONG,0,0,0,0,5,0,NADMO,
+6603,DROUGHT,Northern,Karaga,2022,5,23,DITANI,0,0,0,0,4,0,NADMO,
+6598,DROUGHT,Northern,Nanumba North Municipal,2022,5,5,CHAMBA,0,0,0,0,10,0,NADMO,
+6601,DROUGHT,Northern,Karaga,2022,6,13,BAGLI,0,0,0,0,6,0,NADMO,
+6604,DROUGHT,Northern,Karaga,2022,6,12,SATAN,0,0,0,0,7,0,NADMO,
+6605,DROUGHT,Northern,Karaga,2022,6,27,GORIGU,0,0,0,0,4,0,NADMO,
+7125,DROUGHT,Eastern,Akuapim North,2023,2,18,LARTEH,1,0,0,1,0,0,NADMO,NO ESTIMATED COST WAS CAPTURED
+9435,DROUGHT,North East,Yunyoo-Nasuan District,2025,5,15,Elanchot,0,0,0,20,0,0,NADMO,
+9431,DROUGHT,North East,Yunyoo-Nasuan District,2025,5,15,Nangbam,0,0,0,70,0,0,NADMO,
+9425,DROUGHT,North East,Yunyoo-Nasuan District,2025,5,25,Temaa,0,0,0,50,0,0,NADMO,
+9428,DROUGHT,North East,Yunyoo-Nasuan District,2025,5,20,Montana,0,0,0,50,0,0,NADMO,
+9429,DROUGHT,North East,Yunyoo-Nasuan District,2025,5,5,Bunbong,0,0,0,24,0,0,NADMO,
+9432,DROUGHT,North East,Yunyoo-Nasuan District,2025,5,2,Jinting,0,0,0,100,0,0,NADMO,
+9441,DROUGHT,North East,Yunyoo-Nasuan District,2025,5,13,Pulot,0,0,0,45,0,0,NADMO,
+9446,DROUGHT,North East,Yunyoo-Nasuan District,2025,5,11,Tambing,0,0,0,45,0,0,NADMO,
+9444,DROUGHT,North East,Yunyoo-Nasuan District,2025,5,15,Muak,0,0,0,50,0,0,NADMO,
+9452,DROUGHT,North East,Yunyoo-Nasuan District,2025,5,22,Kujawei,0,0,0,25,0,0,NADMO,
+9448,DROUGHT,North East,Yunyoo-Nasuan District,2025,5,14,Gbimgbankuki,0,0,0,28,0,0,NADMO,
+9453,DROUGHT,North East,Yunyoo-Nasuan District,2025,5,5,Kufuuk,0,0,0,41,0,0,NADMO,
+9458,DROUGHT,North East,Yunyoo-Nasuan District,2025,5,2,Nyouk,0,0,0,10,0,0,NADMO,
+9466,DROUGHT,North East,Yunyoo-Nasuan District,2025,5,26,Kpating,0,0,0,20,0,0,NADMO,
+9430,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,5,Sanbik,0,0,0,60,0,0,NADMO,
+9433,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,17,Waawa,0,0,0,85,0,0,NADMO,
+9426,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,2,Namong,0,0,0,60,0,0,NADMO,
+9427,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,25,Bunbunaa,0,0,0,50,0,0,NADMO,
+9437,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,15,Piabun,0,0,0,38,0,0,NADMO,
+9438,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,5,Mangor,0,0,0,50,0,0,NADMO,
+9440,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,5,Nambosu,0,0,0,65,0,0,NADMO,
+9439,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,15,Dbinyantor,0,0,0,32,0,0,NADMO,
+9443,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,5,Komia,0,0,0,50,0,0,NADMO,
+9447,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,16,Banjan,0,0,0,30,0,0,NADMO,
+9451,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,28,Damanko,0,0,0,48,0,0,NADMO,
+9445,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,216,Gbeduru,0,0,0,40,0,0,NADMO,
+9454,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,26,KPIKPALGBINI,0,0,0,40,0,0,NADMO,
+9457,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,28,,0,0,0,38,0,0,NADMO,
+9450,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,22,Kolick,0,0,0,40,0,0,NADMO,
+9449,DROUGHT,North East,,2025,6,25,Tandiuk,0,0,0,50,0,0,NADMO,
+9456,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,27,Walgba,0,0,0,30,0,0,NADMO,
+9455,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,29,Nabuul,0,0,0,40,0,0,NADMO,
+9464,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,26,Mangbit,0,0,0,15,0,0,NADMO,
+9465,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,9,Damanko,0,0,0,32,0,0,NADMO,
+9469,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,1,Sagban,0,0,0,36,0,0,NADMO,
+9467,DROUGHT,North East,Yunyoo-Nasuan District,2025,6,26,Bunbuna,0,0,0,62,0,0,NADMO,
+10142,DROUGHT,Upper West,Sissala East Municipal,2025,7,17,BAWIESIBELLE,0,0,0,0,51,0,NADMO,"The drought affected one hundred and sixty-three adults, including one hundred males and sixty-three females, damaging a fifty-one hectare farm with an estimated cost of seventy thousand Ghanaian cedis."
+10143,DROUGHT,Upper West,Sissala West,2025,7,20,KOMO,0,0,0,0,20,0,NADMO,"The flood displaced thirty-two adults, including twenty-five males and seven females, and damaged a twenty-hectare farm with an estimated cost of two hundred thousand Ghanaian cedis."
+9436,DROUGHT,North East,Yunyoo-Nasuan District,2025,8,25,Bimbgani,0,0,0,0,0,0,NADMO,
+9442,DROUGHT,North East,Yunyoo-Nasuan District,2025,8,25,Kpengbaal,0,0,0,45,0,0,NADMO,
+9463,DROUGHT,North East,Yunyoo-Nasuan District,2025,8,26,Lagating,0,0,0,15,0,0,NADMO,
+9459,DROUGHT,North East,Yunyoo-Nasuan District,2025,8,26,Latare,0,0,0,15,0,0,NADMO,
+10145,DROUGHT,Upper West,Sissala East Municipal,2025,8,25,WALLEMBELLE,0,0,0,0,53,0,NADMO,"The drought displaced one hundred sixty-six adults, including one hundred males and sixty-six females, and damaging four houses with an estimated cost of three hundred ninety-three thousand Ghanaian cedis"
+10144,DROUGHT,Upper West,Sissala East Municipal,2025,9,8,GWUOSI,0,0,0,0,29,0,NADMO,"The drought affected fifty-four people including thirty-nine males and fifteen females, and damaged twenty-nine hectare with an estimated cost of three hundred thousand Ghanaian cedis"
+1072,PEST AND INSECT INFESTATION,Ashanti,Ejisu Municipal,2017,4,27,"JUABEN, ATIA",0,0,0,0,0,0,NADMO,SEVERAL COMMUNITIES AFFECTED BY ARMY WORK INFESTATION.
+1071,PEST AND INSECT INFESTATION,Ashanti,Sekyere East,2017,4,25,NAAMA AND NSUTAM,0,0,0,0,1,0,NADMO,ABOUT 2 AND HALF ACRES OF MAIZE FARM AFFECTED.
+1075,PEST AND INSECT INFESTATION,Ashanti,Offinso North,2017,4,24,"NKENKANSO, SESEKO, DARSO MANKRAMSO AND TANOKWAEM",0,0,0,0,51,0,NADMO,ABOUT 126 ACRES OF MAIZE FARM AFFECTED
+1076,PEST AND INSECT INFESTATION,Ashanti,Sekyere Kumawu,2017,4,28,"TEMATE, BAHANKRA, AKRONFONSO, BANKO, OYOKO, PEPEASE, KUMAWU",0,0,0,0,41,0,NADMO,ABOUT 100 ACRES OF MAIZE FARM AFFECTED
+1078,PEST AND INSECT INFESTATION,Ashanti,Asante Akim North,2017,4,11,"KWAGYEME, DUKUSE, ANANEKROM, BEBOME, KWAME ADDO, ETC",0,0,0,0,2598,0,NADMO,ABOUT 6420 ACRES OF MAIZE FARM AFFECTED.
+1068,PEST AND INSECT INFESTATION,Ashanti,Ejura Sekyedumase Municipal,2017,4,25,EJURA FARMS,0,0,0,0,182,0,NADMO,450 ACRES OF MAIZE FARMS DESTROYED.
+1087,PEST AND INSECT INFESTATION,Ashanti,Amansie West,2017,4,10,KWABENASO,0,0,0,0,79,0,,ABOUT 194 ACRES OF MAIZE FARM AFFECTED.
+1089,PEST AND INSECT INFESTATION,Ashanti,Amansie West,2017,4,25,DATANO,0,0,0,0,9,0,NADMO,ABOUT 23 ACRES OF MAIZE FARM AFFECTED.
+1090,PEST AND INSECT INFESTATION,Ashanti,Bosome Freho,2017,4,26,"ABOSAMSO, AMINASE, AMOAMASO",0,0,0,0,243,0,NADMO,ABOUT 600 ACRES OF MAIZE FARM AFFECTED.
+1091,PEST AND INSECT INFESTATION,Ashanti,Amansie West,2017,4,25,ABIRAM,0,0,0,0,188,0,NADMO,ABOUT 465 ACRES OF MAIZE FARM AFFECTED.
+1093,PEST AND INSECT INFESTATION,Ashanti,Amansie West,2017,4,25,WATRESO,0,0,0,0,111,0,NADMO,ABOUT 274 ACRES OF MAIZE FARM AFFECTED.
+1025,PEST AND INSECT INFESTATION,Ashanti,Ejura Sekyedumase Municipal,2017,4,25,ADIEMBRA,0,0,0,0,9.7,0,NADMO,
+1031,PEST AND INSECT INFESTATION,Ashanti,Ejura Sekyedumase Municipal,2017,4,25,ABUOM,0,0,0,0,0,0,,
+1085,PEST AND INSECT INFESTATION,Ashanti,Kma,2017,4,7,OHWIM AMANFROM,0,0,0,0,2,0,NADMO,ABOUT 4 ACRES OF MAIZE FARM AFFECTED.
+1714,PEST AND INSECT INFESTATION,Volta,Jasikan,2017,4,6,,0,0,0,0,0,0,NADMO,ESTIMATED COST OF LOSS 22000 RECORDED WITHOUT DETAILS.
+1084,PEST AND INSECT INFESTATION,Ashanti,Ahafo Ano South,2017,5,17,"KYEKYEWERE, MANFO, TEPA, KRUBOA, ATOBRAKROM, ETC",0,0,0,0,65,0,NADMO,ABOUT 160 ACRES OF MAIZE FARM AFFECTED.
+1086,PEST AND INSECT INFESTATION,Ashanti,Sekyere East,2017,5,17,,0,0,0,0,53,0,NADMO,ABOUT 130 ACRES OF MAIZE FARM AFFECTED.
+1082,PEST AND INSECT INFESTATION,Ashanti,Atwima Nwabiagya Municipal,2017,5,26,"AMANCHIA, ABUAKWA, ADANKWAME, MFENSI, BAEKESE",0,0,0,0,25,0,NADMO,ABOUT 62 ACRES OF MAIZE FARM AFFECTED.
+987,PEST AND INSECT INFESTATION,Ashanti,Ejisu Municipal,2017,7,17,Kwamo,0,0,0,0,1.2,0,NADMO,3 Acres of maize farm was severely affected 1 female was affected
+2420,PEST AND INSECT INFESTATION,Upper East,Builsa South,2017,7,8,,0,0,0,0,4,0,NADMO,
+2461,PEST AND INSECT INFESTATION,Upper East,Builsa South,2017,7,7,KAADI,0,0,0,0,31,0,NADMO,
+2480,PEST AND INSECT INFESTATION,Upper East,Builsa South,2017,7,0,BAWKU WEST,0,0,0,629,0,0,NADMO,
+2462,PEST AND INSECT INFESTATION,Upper East,Builsa South,2017,8,5,BAZUA,0,0,0,0,40,0,NADMO,
+2464,PEST AND INSECT INFESTATION,Upper East,Builsa South,2017,8,5,ATUBA,0,0,0,0,16,0,NADMO,
+2465,PEST AND INSECT INFESTATION,Upper East,Builsa South,2017,8,8,BINDURI,0,0,0,0,22,0,NADMO,
+1805,PEST AND INSECT INFESTATION,Brong Ahafo,Nkoranza North,2019,1,28,ADOE,0,0,0,0,6.89,0,NADMO,
+2437,PEST AND INSECT INFESTATION,Brong Ahafo,Nkoranza North,2019,1,20,,0,0,0,0,6.5,0,NADMO,
+3368,PEST AND INSECT INFESTATION,Ashanti,Mampong Municipal,2019,4,23,ASAAM,0,0,0,0,2,0,NADMO,
+3370,PEST AND INSECT INFESTATION,Ashanti,Obuasi Municipal,2019,4,23,ANWONA,0,0,0,0,1,0,NADMO,
+3372,PEST AND INSECT INFESTATION,Ashanti,Asante Akim Central Municipal,2019,4,23,AGOGO,0,0,0,0,1214,0,NADMO,THE FALL ARMY WORM INFESTATION AFFECTED 1472 FEMALES AND 286 MALES
+3371,PEST AND INSECT INFESTATION,Ashanti,Obuasi Municipal,2019,4,23,APITIKOOKO,0,0,0,0,1,0,NADMO,
+2373,PEST AND INSECT INFESTATION,Eastern,Suhum Municipal,2019,4,19,"ABISIM,NANKESE,DAWA,ADA,ADDO NKWANTA,OBOMOFOD ENSUA",0,0,0,0,77.7,0,NADMO,
+1860,PEST AND INSECT INFESTATION,Western,Aowin,2019,4,18,,0,0,0,0,4,0,NADMO,
+2552,PEST AND INSECT INFESTATION,Ashanti,,2019,7,31,NHYIAESO,0,4,0,4,2,2000,Nadmo,
+2553,PEST AND INSECT INFESTATION,Ashanti,,2019,7,31,NHYIAESO,0,0,0,1,1,1500,Nadmo,
+2554,PEST AND INSECT INFESTATION,Ashanti,,2019,7,31,NHYIAESO,0,0,0,2,1,1600,Nadmo,
+2555,PEST AND INSECT INFESTATION,Ashanti,,2019,7,29,"FOASE, APEMANIM, MPATASIE, TRABUOM",0,0,0,160,65,7000,Nadmo,
+3920,PEST AND INSECT INFESTATION,Ashanti,Obuasi East,2020,4,24,OBUASI EAST,0,0,0,1,1,0,Nadmo,
+3917,PEST AND INSECT INFESTATION,Ashanti,Ejura Sekyedumase Municipal,2020,5,20,"ABRAWANOR 4, AGYAMASU 3",0,0,17,0,7,0,Nadmo,
+4232,PEST AND INSECT INFESTATION,Eastern,Okere,2020,5,25,Kofi Dede,0,0,0,0,0,0,NADMO,
+4931,PEST AND INSECT INFESTATION,Greater Accra,Shai Osu Doku,2020,5,29,"Asutsuare,kotokor,Saihe,Asilevi korpe,Ada Kope,Natriku",0,0,0,179,0,0,NADMO,
+4716,PEST AND INSECT INFESTATION,Ashanti,Old Tafo Municipal,2020,11,4,Old Tafo 4 miles,0,0,0,0,0,0,NADMO,
+10041,PEST AND INSECT INFESTATION,Northern,Karaga,2025,7,27,NUKUDUGU,0,0,0,0,0,0,NADMO,ESTIMATED COST WAS NOT STATED
+10038,PEST AND INSECT INFESTATION,Northern,Karaga,2025,7,3,KARAGA,0,0,0,0,0,0,NADMO,ESTIMATED COST WAS NOT STATED
+10037,PEST AND INSECT INFESTATION,Northern,Karaga,2025,7,6,NANGUNG,0,0,0,0,0,0,NADMO,
+10039,PEST AND INSECT INFESTATION,Northern,Karaga,2025,7,25,KASHELI,0,0,0,0,0,0,NADMO,ESTIMATED COST WAS NOT STATED
+10045,PEST AND INSECT INFESTATION,Northern,Saboba,2025,8,13,KUJOONI,0,0,0,0,0,0,NADMO,
+10047,PEST AND INSECT INFESTATION,Northern,Saboba,2025,8,13,NNAYILL SACHIDO,0,0,0,0,0,0,NADMO,
+10023,PEST AND INSECT INFESTATION,Upper West,Lambussie Karni,2025,8,17,ZINKOGNUO,0,0,0,1,4,0,NADMO,"A four-hectare farm and a house were damaged, affecting 22 people, including 12 children."
+10029,PEST AND INSECT INFESTATION,Upper West,Lambussie Karni,2025,8,19,KELFENSI,0,0,0,1,4,0,NADMO,"The fall armyworm damaged a four-hectare farm, affecting the thirty people, including sixteen children—nine males and seven females—and two houses where they lived."
+10028,PEST AND INSECT INFESTATION,Upper West,Lambussie Karni,2025,8,17,GYANVUURO,0,0,0,0,3,0,NADMO,"The fall armyworm damaged a three-hectare farm, affecting the eighteen people, including ten children - six males and four females."
+10026,PEST AND INSECT INFESTATION,Upper West,Lambussie Karni,2025,8,17,Naawie,0,0,0,0,5,0,NADMO,"The fall armyworm damaged a five-hectare farm, affecting the twenty-three people, including fourteen children -seven males and seven females."
+10030,PEST AND INSECT INFESTATION,Upper West,Lambussie Karni,2025,8,21,KOKOLIGU,0,0,0,0,2,0,NADMO,"The fall armyworm damaged a two-hectare farm, affecting the ten people, including five children—four males and a female."
+10031,PEST AND INSECT INFESTATION,Upper West,Lambussie Karni,2025,8,21,PIINA,0,0,0,1,1,0,NADMO,"The fall armyworm damaged a hectare farm, affecting the twelve people, including eight children -three males and five females- and four adults ."
+10032,PEST AND INSECT INFESTATION,Upper West,Lambussie Karni,2025,8,21,GBERKUO,0,0,0,0,1,0,NADMO,"The fall armyworm damaged a hectare farm, affecting the SIX people, including three children—two males and a female."
+10034,PEST AND INSECT INFESTATION,Upper West,Lambussie Karni,2025,8,19,BUSIGYA,0,0,0,0,16,0,NADMO,"The fall armyworm damaged a sixteen-hectare farm, affecting seventy-six people, including forty-three children—twenty-four males and nineteen females. The estimated cost was thirty-nine thousand Ghana cedis."
+10033,PEST AND INSECT INFESTATION,Upper West,Lambussie Karni,2025,8,19,PANNA,0,0,0,3,15,0,NADMO,"The fall armyworm damaged a 15-hectare farm, affecting the twenty-four people, including thirteen children—eight males and five females. The estimated cost for the farm was 40000 Ghana cedis."
+9915,PEST AND INSECT INFESTATION,Northern,Karaga,2025,11,25,YIBEE,0,0,0,0,4,0,NADMO,TWENTYONE PEOPLE WERE DISPLACED
+9993,PEST AND INSECT INFESTATION,Northern,Kumbumgu,2025,12,4,SINGA,0,0,0,0,28,0,NADMO,
