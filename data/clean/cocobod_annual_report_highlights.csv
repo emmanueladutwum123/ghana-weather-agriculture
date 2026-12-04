@@ -1,0 +1,43 @@
+report,crop_year,item,value,source_line
+2012/13,2011/12,producer_price_ghs_t,3280.0,"Main Crop (Cocoa) (GH¢) - (per tonne)                       3,280          3,392           3.41"
+2012/13,2012/13,producer_price_ghs_t,3392.0,"Main Crop (Cocoa) (GH¢) - (per tonne)                       3,280          3,392           3.41"
+2012/13,2011/12,purchases_t,879348.0,"Cocoa (purchases)                                         879,348         835,466          (4.99)"
+2012/13,2012/13,purchases_t,835466.0,"Cocoa (purchases)                                         879,348         835,466          (4.99)"
+2012/13,2011/12,fob_usd_t,2918.0,"Achieved F.O.B. (US$) - per tonne of Cocoa               2,918.00       2,360.00         (23.64)"
+2012/13,2012/13,fob_usd_t,2360.0,"Achieved F.O.B. (US$) - per tonne of Cocoa               2,918.00       2,360.00         (23.64)"
+2014/15,2014/15,producer_price_ghs_t,5600.0,"Main Crop (Cocoa) (GH¢) - (per tonne)                        5,600                 3,392          65.09"
+2014/15,2013/14,producer_price_ghs_t,3392.0,"Main Crop (Cocoa) (GH¢) - (per tonne)                        5,600                 3,392          65.09"
+2014/15,2014/15,purchases_t,740254.0,"Cocoa (purchases)                                          740,254               896,883        (17.46)"
+2014/15,2013/14,purchases_t,896883.0,"Cocoa (purchases)                                          740,254               896,883        (17.46)"
+2014/15,2014/15,fob_usd_t,2810.0,"Achieved F.O.B. (US$) - per tonne of Cocoa                     2,810.00              2,434.00          15.45"
+2014/15,2013/14,fob_usd_t,2434.0,"Achieved F.O.B. (US$) - per tonne of Cocoa                     2,810.00              2,434.00          15.45"
+2015/16,2015/16,producer_price_ghs_t,6800.0,"Main Crop (Cocoa)                                                 6,800          5,600        21.43"
+2015/16,2014/15,producer_price_ghs_t,5600.0,"Main Crop (Cocoa)                                                 6,800          5,600        21.43"
+2015/16,2015/16,purchases_t,778043.0,"Cocoa Purchased                                               778,043          740,254         5.10"
+2015/16,2014/15,purchases_t,740254.0,"Cocoa Purchased                                               778,043          740,254         5.10"
+2015/16,2015/16,fob_usd_t,3015.0,"Achieved F.O.B (US$ per tonne of Cocoa)                          3,015            2,810         7.30"
+2015/16,2014/15,fob_usd_t,2810.0,"Achieved F.O.B (US$ per tonne of Cocoa)                          3,015            2,810         7.30"
+2016/17,2016/17,producer_price_ghs_t,7600.0,"Main Crop (Cocoa) (GH¢) - (per tonne)                                        7,600            6,800        11.76"
+2016/17,2015/16,producer_price_ghs_t,6800.0,"Main Crop (Cocoa) (GH¢) - (per tonne)                                        7,600            6,800        11.76"
+2016/17,2016/17,purchases_t,969540.0,"Cocoa (purchases)                                                         969,540             778,043        24.61"
+2016/17,2015/16,purchases_t,778043.0,"Cocoa (purchases)                                                         969,540             778,043        24.61"
+2016/17,2016/17,fob_usd_t,2912.43,"Achieved F.O.B. (US$) - per tonne of Cocoa                              2,912.43            3,073.19        (5.23)"
+2016/17,2015/16,fob_usd_t,3073.19,"Achieved F.O.B. (US$) - per tonne of Cocoa                              2,912.43            3,073.19        (5.23)"
+2017/18,2017/18,producer_price_ghs_t,7600.0,"Main Crop (Cocoa)                            7,600            7,600             -"
+2017/18,2016/17,producer_price_ghs_t,7600.0,"Main Crop (Cocoa)                            7,600            7,600             -"
+2017/18,2017/18,purchases_t,904740.0,"Cocoa Purchased                                      904,740          969,540         (6.68)"
+2017/18,2016/17,purchases_t,969540.0,"Cocoa Purchased                                      904,740          969,540         (6.68)"
+2017/18,2017/18,fob_usd_t,2152.0,"Achieved F.O.B (US$ per tonne of Cocoa)                 2,152            2,678       (19.64)"
+2017/18,2016/17,fob_usd_t,2678.0,"Achieved F.O.B (US$ per tonne of Cocoa)                 2,152            2,678       (19.64)"
+2018/19,2018/19,producer_price_ghs_t,,not read: table layout not parsed
+2018/19,2018/19,purchases_t,,not read: table layout not parsed
+2018/19,2018/19,fob_usd_t,,not read: table layout not parsed
+2019/20,2019/20,producer_price_ghs_t,8240.0,"Main Crop (Cocoa)                                         8,240                7,600             8.42"
+2019/20,2018/19,producer_price_ghs_t,7600.0,"Main Crop (Cocoa)                                         8,240                7,600             8.42"
+2019/20,2019/20,purchases_t,775488.0,"Cocoa Purchased                                         775,488               811,250           (4.41)"
+2019/20,2018/19,purchases_t,811250.0,"Cocoa Purchased                                         775,488               811,250           (4.41)"
+2019/20,2019/20,fob_usd_t,2477.0,"Achieved F.O.B (US$ per tonne of Cocoa)                   2,477                 2,182           13.52"
+2019/20,2018/19,fob_usd_t,2182.0,"Achieved F.O.B (US$ per tonne of Cocoa)                   2,477                 2,182           13.52"
+2020/21,2020/21,producer_price_ghs_t,,not read: table layout not parsed
+2020/21,2020/21,purchases_t,,not read: table layout not parsed
+2020/21,2020/21,fob_usd_t,,not read: table layout not parsed

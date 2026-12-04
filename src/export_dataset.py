@@ -226,35 +226,38 @@ def main():
         ["Weather and agriculture in Ghana: dataset"],
         [f"Author: Emmanuel Adutwum. Built {built} from data/panel/ by src/export_dataset.py."],
         [""],
+        ["Ghanaian sources (COCOBOD, Bank of Ghana, Ghana Statistical Service, Ministry of Food and Agriculture, Ghana Meteorological Agency) are the main data. International sources are supplementary: kept until Ghana Meteorological Agency station data is obtained, and for comparison."],
+        ["COCOBOD regional cocoa purchases and annual report figures are in handover/cocoa_weather_climate_dataset.xlsx and data/clean/cocobod_*.csv."],
+        [""],
         ["Rules applied throughout"],
         ["No value has been estimated, interpolated or filled in. An empty cell is missing data."],
         ["Zone weather is the unweighted mean over the member regions or sites, and is missing unless every member has a value."],
         ["Quarterly and annual weather need all 3 or all 12 months; otherwise missing."],
-        ["NASA POWER rainfall for June 2026 is an outlier (3 to 10 SD above normal; CHIRPS shows 0.5 SD below to 1.3 SD above). It is flagged, not dropped. CHIRPS is the main rainfall measure."],
+        ["NASA POWER rainfall for June 2026 is an outlier (3 to 10 SD above normal; CHIRPS shows 0.5 SD below to 1.3 SD above). It is flagged, not dropped. Until Ghana Meteorological Agency station data is obtained, CHIRPS is the monthly rainfall measure used (supplementary, international)."],
         ["Full source documentation, download dates and known problems: data/README.md (included in the zip)."],
         ["Raw files with URL, download time and SHA-256: data/raw/MANIFEST.csv in the repository."],
         [""],
         ["Sheets"],
         ["Codebook: one row per column of every panel, with unit, source and coverage."],
-        ["Sources: each source, its coverage and licence."],
+        ["Sources: each source, whether it is Ghanaian or international, its coverage, licence, website and the exact file downloaded (full log of every raw file with download date: data/raw/MANIFEST.csv in the repository)."],
     ] + [[f"{s}: {d}"] for s, _, d in PANELS]
 
     sources = pd.DataFrame([
-        ("Bank of Ghana", "Cocoa bean, product and total export value; LIFFE and CSCE cocoa prices", "Monthly", "2005-01 to 2026-03", "No licence stated"),
-        ("Eurostat Comext", "EU27 imports of cocoa beans from Ghana, tonnes and EUR", "Monthly", "2002-01 to 2026-08", "Reuse with acknowledgement"),
-        ("World Food Programme (HDX)", "Market food prices, 44 markets, 26 commodities", "Monthly", "2006-01 to 2023-07", "CC BY-IGO"),
-        ("Ghana Statistical Service", "Agricultural GDP by sub-sector, constant 2013 prices", "Quarterly", "2006 Q1 to 2026 Q2", "No licence stated"),
-        ("Ghana Statistical Service", "Monthly Indicator of Economic Growth", "Monthly", "2023-01 to 2026-07", "No licence stated"),
-        ("Ghana Statistical Service", "Regional food CPI, 16 regions", "Monthly", "2022-09 to 2026-10", "No licence stated"),
-        ("FAOSTAT", "Area, production, yield: cocoa, maize, rice, cassava, yams, millet, sorghum", "Annual", "1961 to 2024", "CC BY 4.0"),
-        ("MoFA SRID", "Production and cropped area of 11 crops", "Annual", "2009 to 2021", "No licence stated"),
-        ("World Bank Pink Sheet", "Cocoa, maize, rice prices", "Monthly", "1960-01 to 2026-10", "CC BY 4.0"),
-        ("CHIRPS v2.0", "Rainfall, 0.05 deg grid averaged to 16 regions", "Monthly", "1981-01 onward (see Codebook)", "Public domain"),
-        ("NASA POWER", "Rainfall, temperature, humidity at 9 sites", "Monthly", "1981-01 to 2026-09", "Public, NASA"),
-        ("CRU TS 4.09 (World Bank CCKP)", "National rainfall and temperature", "Monthly", "1901-01 to 2024-12", "CC BY 4.0"),
-        ("NOAA CPC", "Nino 3.4 index (ERSSTv5, OISSTv2)", "Monthly", "1950-01 / 1982-01 to 2026", "Public domain"),
-        ("geoBoundaries", "Region boundaries (ADM1, 16 regions)", "", "2021 boundaries", "CC BY-SA 2.0"),
-    ], columns=["source", "series", "frequency", "coverage", "licence"])
+        ("Ghana: Bank of Ghana", "Bank of Ghana", "Cocoa bean, product and total export value; LIFFE and CSCE cocoa prices", "Monthly", "2005-01 to 2026-03", "No licence stated", "https://www.bog.gov.gh/economic-data/merchandise-trade-flows/", "https://www.bog.gov.gh/wp-content/uploads/2026/06/Statistical-Bulletin-Monthly_MAR_2026_APPROVED.xlsx"),
+        ("International (supplementary)", "Eurostat Comext", "EU27 imports of cocoa beans from Ghana, tonnes and EUR", "Monthly", "2002-01 to 2026-08", "Reuse with acknowledgement", "https://ec.europa.eu/eurostat/comext/newxtweb/", "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409"),
+        ("International (supplementary)", "World Food Programme (HDX)", "Market food prices, 44 markets, 26 commodities", "Monthly", "2006-01 to 2023-07", "CC BY-IGO", "https://data.humdata.org/dataset/wfp-food-prices-for-ghana", "https://data.humdata.org/dataset/626e809c-c4fc-467b-a60c-129acb5e9320/resource/e877350b-146f-4fa7-8690-db9605eea78c/download/wfp_food_prices_gha.csv"),
+        ("Ghana: Ghana Statistical Service", "Ghana Statistical Service", "Agricultural GDP by sub-sector, constant 2013 prices", "Quarterly", "2006 Q1 to 2026 Q2", "No licence stated", "https://statsghana.gov.gh/", "https://statsghana.gov.gh/api/minio/file?key=data_statistics/economic/National%20Accounts/QuarterlyGDPbyProductionApproach/Rebased_GDP_quarterly_bulletin_2006_2026Q2_September%202026%20edition.xlsx"),
+        ("Ghana: Ghana Statistical Service", "Ghana Statistical Service", "Monthly Indicator of Economic Growth", "Monthly", "2023-01 to 2026-07", "No licence stated", "https://statsghana.gov.gh/", "https://statsghana.gov.gh/api/minio/file?key=data_statistics/economic/National%20Accounts/MonthlyIndicatorofEconomicGrowth/July%202026%20MIEG%20Bulletin.xlsb"),
+        ("Ghana: Ghana Statistical Service", "Ghana Statistical Service", "Regional food CPI, 16 regions", "Monthly", "2022-09 to 2026-10", "No licence stated", "https://statsghana.gov.gh/", "https://statsghana.gov.gh/api/minio/file?key=data_statistics/economic/Price%20Indices/CPI/CPI%20Coicop%20Annexes/October%202026%20CPI%20COICOP%20Annexes.xlsx"),
+        ("International (supplementary)", "FAOSTAT", "Area, production, yield: cocoa, maize, rice, cassava, yams, millet, sorghum", "Annual", "1961 to 2024", "CC BY 4.0", "https://www.fao.org/faostat/en/#data/QCL", "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_Africa.zip"),
+        ("Ghana: Ministry of Food and Agriculture", "MoFA SRID", "Production and cropped area of 11 crops", "Annual", "2009 to 2021", "No licence stated", "https://mofa.gov.gh/site/publications/research-reports", "https://mofa.gov.gh/site/images/pdf/ (four PDFs, 2018 to 2021 editions)"),
+        ("International (supplementary)", "World Bank Pink Sheet", "Cocoa, maize, rice prices", "Monthly", "1960-01 to 2026-10", "CC BY 4.0", "https://www.worldbank.org/en/research/commodity-markets", "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"),
+        ("International (supplementary)", "CHIRPS v2.0", "Rainfall, 0.05 deg grid averaged to 16 regions", "Monthly", "1981-01 onward (see Codebook)", "Public domain", "https://www.chc.ucsb.edu/data/chirps", "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/"),
+        ("International (supplementary)", "NASA POWER", "Rainfall, temperature, humidity at 9 sites", "Monthly", "1981-01 to 2026-09", "Public, NASA", "https://power.larc.nasa.gov/data-access-viewer/", "https://power.larc.nasa.gov/api/temporal/monthly/point"),
+        ("International (supplementary)", "CRU TS 4.09 (World Bank CCKP)", "National rainfall and temperature", "Monthly", "1901-01 to 2024-12", "CC BY 4.0", "https://climateknowledgeportal.worldbank.org/country/ghana", "https://cckpapi.worldbank.org/cckp/v1/"),
+        ("International (supplementary)", "NOAA CPC", "Nino 3.4 index (ERSSTv5, OISSTv2)", "Monthly", "1950-01 / 1982-01 to 2026", "Public domain", "https://www.cpc.ncep.noaa.gov/data/indices/", "https://www.cpc.ncep.noaa.gov/data/indices/ersst5.nino.mth.91-20.ascii and https://www.cpc.ncep.noaa.gov/data/indices/sstoi.indices"),
+        ("International (map boundaries only)", "geoBoundaries", "Region boundaries (ADM1, 16 regions)", "", "2021 boundaries", "CC BY-SA 2.0", "https://www.geoboundaries.org/", "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/GHA/ADM1/geoBoundaries-GHA-ADM1.geojson"),
+    ], columns=["origin", "source", "series", "frequency", "coverage", "licence", "website", "file_downloaded"])
 
     xlsx = OUT / f"{STEM}.xlsx"
     with pd.ExcelWriter(xlsx, engine="openpyxl") as xw:
@@ -265,7 +268,7 @@ def main():
             df.to_excel(xw, sheet_name=sheet, index=False)
         wb = xw.book
         wb["README"]["A1"].font = Font(bold=True, size=14)
-        for r in (4, 12):
+        for r in (7, 15):
             wb["README"].cell(r, 1).font = Font(bold=True)
         for ws in wb.worksheets[1:]:
             ws.freeze_panes = "A2" if ws.title in ("Sources", "Codebook") else "C2"
@@ -274,6 +277,12 @@ def main():
             for i, col in enumerate(ws.iter_cols(min_row=1, max_row=min(ws.max_row, 200)), 1):
                 w = max(len(str(c.value)) if c.value is not None else 0 for c in col)
                 ws.column_dimensions[get_column_letter(i)].width = min(max(w + 2, 8), 70)
+        for col in ("G", "H"):
+            for c in wb["Sources"][col][1:]:
+                url = str(c.value).split(" ")[0]
+                if url.startswith("http"):
+                    c.hyperlink = url
+                    c.font = Font(color="0563C1", underline="single")
         for c in wb["Codebook"]["D"][1:]:
             c.alignment = Alignment(wrap_text=True, vertical="top")
 
