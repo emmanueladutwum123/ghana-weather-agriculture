@@ -36,5 +36,22 @@ xtreg ln_purchases gmet_rain_cal_mm dry_months_cy hdd30_cy, fe vce(cluster area_
 * Store the result for tables later
 estimates store fe_baseline
 
+* Export the results for the proposal table (read by proposal/make_assets.py)
+matrix T = r(table)'
+local terms : rownames T
+local N = e(N)
+local G = e(N_g)
+local r2w = e(r2_w)
+file open out using "stata/regression_results.csv", write replace
+file write out "term,b,se,t,p,ll,ul" _n
+forvalues i = 1/`=rowsof(T)' {
+    local term : word `i' of `terms'
+    file write out "`term'," (T[`i',1]) "," (T[`i',2]) "," (T[`i',3]) "," (T[`i',4]) "," (T[`i',5]) "," (T[`i',6]) _n
+}
+file write out "N,`N',,,,," _n
+file write out "groups,`G',,,,," _n
+file write out "r2_within,`r2w',,,,," _n
+file close out
+
 log close
 translate "stata/regression_log.smcl" "stata/regression_log.pdf", replace

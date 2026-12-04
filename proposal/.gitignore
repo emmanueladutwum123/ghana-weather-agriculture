@@ -7,3 +7,4 @@ main.pdf
 _word.tex
 figures/*.png
 !figures/map.png
+!figures/cocobod_purchases_table.png

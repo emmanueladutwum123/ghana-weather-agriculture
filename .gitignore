@@ -38,3 +38,4 @@ dataset/ghana_weather_agriculture_dataset/
 data/raw/cpc_temp/
 add_sources.log
 stata/codebook_log.smcl
+stata/regression_log.smcl

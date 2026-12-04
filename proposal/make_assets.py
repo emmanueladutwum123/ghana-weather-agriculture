@@ -187,6 +187,24 @@ def tab_descriptives():
     return len(a)
 
 
+def tab_regression():
+    """Regression table from stata/regression_results.csv (written by stata/regression.do)."""
+    r = pd.read_csv(ROOT / "stata" / "regression_results.csv").set_index("term")
+    rows = [("gmet_rain_cal_mm", "Annual rainfall, GMet (per 100 mm)", 100),
+            ("dry_months_cy", "Dry months (rain below 100 mm)", 1),
+            ("hdd30_cy", "Heat degree days above 30 \\textdegree{}C", 1)]
+    out = []
+    for term, label, k in rows:
+        b, se, p = r.loc[term, "b"] * k, r.loc[term, "se"] * k, r.loc[term, "p"]
+        out.append(f"{label} & {b:.4f} & ({se:.4f}) & {p:.2f} \\\\")
+    n, g, r2 = int(r.loc["N", "b"]), int(r.loc["groups", "b"]), r.loc["r2_within", "b"]
+    body = ("\\begin{tabularx}{\\textwidth}{Lrrr}\n\\toprule\n"
+            "Variable & Coefficient & Std. error & p-value \\\\\n\\midrule\n" + "\n".join(out) +
+            f"\n\\midrule\nObservations (area-crop years) & {n} & & \\\\\nCOCOBOD areas & {g} & & \\\\\n"
+            f"Within R-squared & {r2:.2f} & & \\\\\n\\bottomrule\n\\end{{tabularx}}\n")
+    (TAB / "regression.tex").write_text(body)
+
+
 def main():
     for d in (FIG, TAB):
         d.mkdir(parents=True, exist_ok=True)
@@ -195,6 +213,7 @@ def main():
     fig_climate()
     fig_map()
     n = tab_descriptives()
+    tab_regression()
     print(f"bib entries: {len(keys)}; sample: {n} area-crop years")
 
 

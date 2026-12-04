@@ -88,6 +88,8 @@ The third part estimates the link between weather and production with a simple p
 \label{eq:main}
 \end{equation}
 where $P_{at}$ is cocoa purchased in area $a$ in crop year $t$, $\mathit{Rain}$ is annual rainfall, $\mathit{Dry}$ is the number of months with less than 100 mm of rain, and $\mathit{HDD}$ is heat degree days above 30\,\textdegree{}C \cite{Schlenker2009}. The area effects $\alpha_a$ compare each area only with itself in other years, so lasting differences between areas, such as soil or farm size, do not drive the results \cite{Dell2014}. I will run it in Stata \cite{StataCorp2025}. With six areas and ten years there are 60 observations, so the estimates will be imprecise and I will read them as a first look rather than a final answer. I will also check whether the results change when I use the gridded rainfall instead of the station rainfall, or add last year's weather.
+
+Table~\ref{tab:reg} reports a first run of Equation~\ref{eq:main}, with standard errors clustered by area. None of the three weather variables is statistically significant at the usual 5 percent level. The dry months coefficient has the sign I expected: one more dry month in a crop year goes with about 2.9 percent lower purchases in that area, but the p-value is 0.15. Rainfall and heat show no clear effect, and the three variables together explain only about 9 percent of the year-to-year change within areas. With six areas the standard errors are themselves uncertain, so I treat this table as a starting point to discuss with my mentor, not as a finding.
 % TODO Emmanuel: confirm the model with Professor Mazumder before running it.
 
 % ============================================================================
@@ -95,13 +97,13 @@ where $P_{at}$ is cocoa purchased in area $a$ in crop year $t$, $\mathit{Rain}$ 
 
 All data are public. I use Ghanaian institutions first and international sources only where no Ghanaian series exists (Table~\ref{tab:sources}).
 
-Cocoa production comes from COCOBOD's table of regional cocoa purchases \cite{GhanaCocoaBoardnde}. Purchases are the graded cocoa bought from farmers, so they leave out beans smuggled across the border. COCOBOD publishes six areas: the old Western Region (which it labels Western North), Ashanti, Brong Ahafo (now Bono, Bono East and Ahafo), Eastern, Central and Volta, which I assume includes Oti (Figure~\ref{fig:map}). Its regional table ends in 2019/20, which is why the study covers 2010/11 to 2019/20; national figures for later years come from government documents \cite{MinistryofFinance2021b,MinistryofFinance2022,GhanaCocoaBoard2024,StateInterestsandGovernanceAuthoritynd,MinistryofFinance2026}.
+Cocoa production comes from COCOBOD's table of regional cocoa purchases \cite{GhanaCocoaBoardnde}. Figure~\ref{fig:cocobod} shows part of that table as it appears on the COCOBOD website. Purchases are the graded cocoa bought from farmers, so they leave out beans smuggled across the border. COCOBOD publishes six areas: the old Western Region (which it labels Western North), Ashanti, Brong Ahafo (now Bono, Bono East and Ahafo), Eastern, Central and Volta, which I assume includes Oti (Figure~\ref{fig:map}). Its regional table ends in 2019/20, which is why the study covers 2010/11 to 2019/20; national figures for later years come from government documents \cite{MinistryofFinance2021b,MinistryofFinance2022,GhanaCocoaBoard2024,StateInterestsandGovernanceAuthoritynd,MinistryofFinance2026}.
 
 Rainfall comes from the Ghana Meteorological Agency, as published by the Ministry of Food and Agriculture for the ten pre-2019 regions \cite{MinistryofFoodandAgriculture2018,MinistryofFoodandAgriculture2019,MinistryofFoodandAgriculture2020,MinistryofFoodandAgriculture2021}. These regions match COCOBOD's six areas exactly. Because the Ministry publishes only annual totals, I use the CHIRPS gridded rainfall for the monthly average and the count of dry months \cite{Funk2015,ClimateHazardsCenternd}, and the NOAA CPC data for daily maximum and minimum temperature \cite{NOAAPhysicalSciencesLaboratorynd}, averaged over each region's outline \cite{Runfola2020}. Regional characteristics, including population, education, employment and ethnic background, come from the 2021 Population and Housing Census \cite{GhanaStatisticalService2021a,GhanaStatisticalService2021b,GhanaStatisticalService2021c}, and land area from the Ministry of Food and Agriculture \cite{MinistryofFoodandAgriculture2021}.
 
 Data on individual farmers, such as land size, output and soil, are not published by region. Three Ghana Statistical Service surveys hold them: the Ghana Census of Agriculture 2017/18 \cite{GhanaStatisticalService2018}, the Ghana Living Standards Survey Round 7 \cite{GhanaStatisticalServicenda} and the Annual Household Income and Expenditure Survey \cite{GhanaStatisticalServicendb}. I will apply for access through the GSS and FAO microdata catalogues. I also draw on COCOBOD's news pages and annual reports \cite{GhanaCocoaBoardndd} and on Ghanaian newspapers.
 
-I process the data in Python \cite{McKinney2010,Hunter2007} and store them as Stata datasets in which every variable carries its source and full reference. An Excel workbook with the same ten years, and the source of every sheet, accompanies this proposal.
+I process the data in Python \cite{McKinney2010,Hunter2007} and store them as Stata datasets in which every variable carries its source and full reference. The code for this was written with the help of an AI assistant \cite{Anthropic2026}; the Declarations describe how. An Excel workbook with the same ten years, and the source of every sheet, accompanies this proposal.
 
 % ============================================================================
 \section{Ethics}\label{sec:ethics}
@@ -124,7 +126,7 @@ Period & Objectives \\
 \midrule
 Fall 2026 (done) & Topic, data sources, ten-year data set in Stata and Excel, proposal \\
 Winter block 2027 & Write up the farmers' issues; describe production and climate by region; apply for access to farm-level survey data \\
-Spring, weeks 1 to 4 & Agree the regression with my mentor and run it; check the results with other rainfall measures \\
+Spring, weeks 1 to 4 & Agree the final model with my mentor, building on the first run in Table~\ref{tab:reg}; check the results with other rainfall measures \\
 Spring, weeks 5 to 9 & Write the results; compare production changes with farmers' incomes \\
 Spring, weeks 10 to 14 & Full draft of the paper; revise after my mentor's comments \\
 End of spring semester & Final paper and presentation \\
@@ -206,6 +208,21 @@ Region outlines & geoBoundaries \cite{Runfola2020} & 16 regions & International 
 
 \begin{figure}[!htbp]
 \centering
+\includegraphics[width=\textwidth]{figures/cocobod_purchases_table.png}
+\caption{COCOBOD's table of regional cocoa purchases (tonnes), crop years 2011/12 to 2019/20, as published on the Ghana Cocoa Board website. Screenshot taken by the author on 4 December 2026 from \url{https://cocobod.gh/cocoa-purchases}. Source: Ghana Cocoa Board \cite{GhanaCocoaBoardnde}. The column labelled Western North covers the whole pre-2019 Western Region, and Western South is not reported; this table is the production data in Table~\ref{tab:desc} and Figure~\ref{fig:production}.}
+\label{fig:cocobod}
+\end{figure}
+
+\begin{table}[!htbp]
+\caption{First run of the fixed-effects regression of cocoa production on weather, crop years 2010/11 to 2019/20}\label{tab:reg}
+\footnotesize
+\input{tables/regression.tex}
+\par\smallskip
+\raggedright\footnotesize Dependent variable: log of COCOBOD cocoa purchases in the area. All models include area fixed effects; standard errors clustered by COCOBOD area in parentheses. Estimated in Stata 19.5 \cite{StataCorp2025} with stata/regression.do on stata/data/capstone\_area\_2010\_2019.dta. Variable sources: purchases \cite{GhanaCocoaBoardnde}; rainfall \cite{MinistryofFoodandAgriculture2021}; dry months \cite{Funk2015,Wood2001}; heat degree days \cite{NOAAPhysicalSciencesLaboratorynd,Schlenker2009}.
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
 \includegraphics[width=0.6\textwidth]{figures/map.png}
 \caption{The cocoa regions: share of national cocoa purchases by COCOBOD area, 2010/11 to 2019/20. Grey regions have no cocoa purchases. Data from \cite{GhanaCocoaBoardnde}; region outlines from \cite{Runfola2020}. Map drawn by the author.}
 \label{fig:map}
@@ -233,7 +250,7 @@ I thank my mentor, Professor Diya Mazumder, for her guidance at each of our meet
 
 \section*{Declarations}
 
-\textbf{Use of generative AI.} I used Claude (Opus 5.5 version), a large language model by Anthropic \cite{Anthropic2026}, in November and December 2026. It wrote the code that downloads, cleans and combines the data and draws the figures, helped me find and check sources against Crossref and the original documents, and drafted text from my notes, which I then rewrote in my own words. I checked every number and reference against its source and I am responsible for the content.
+\textbf{Use of generative AI.} I used Claude (Opus 5.5 version), a large language model by Anthropic \cite{Anthropic2026}, in November and December 2026. It wrote the Python code that downloads, cleans and combines the data and draws the figures, and the Stata do-files that attach the sources to each variable and run the regression in Table~\ref{tab:reg}; the regression itself was estimated by Stata on my computer. It also helped me find sources and check them against Crossref and the original documents, and it drafted text from my notes, which I then rewrote in my own words. I checked every number and reference against its source and I am responsible for the content. The tool is listed in the references, following the APA Style guidance on citing generative AI.
 % TODO Emmanuel: make this statement match exactly what I did, following Professor Mazumder's and Soka's rules on AI.
 
 \textbf{Data availability.} Data, code and the Stata files are at \url{https://github.com/emmanueladutwum123/ghana-weather-agriculture}.
