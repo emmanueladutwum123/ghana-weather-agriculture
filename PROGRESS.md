@@ -1,5 +1,9 @@
 # Progress log
 
+## 4 December 2026 (evening): submitted proposal saved
+
+The Capstone 390 proposal as submitted on 4 December 2026 (PDF, Word document and Overleaf zip) is kept unchanged in `submitted/2026-12-04 Capstone 390 Proposal/`. Later revisions go in `proposal/`; compare against this folder to see what changed since submission.
+
 ## 4 December 2026: rebuilt after the local folder was lost; proposal revised to Professor Mazumder's minutes
 
 The local project folder disappeared on 3 December 2026 (cause unknown; not removed by any script). The repository was cloned again from GitHub (e45d015) and everything made after that commit was rebuilt: the .venv, the census PDFs and NADMO database (src/regional_context.py), the Turnaround Strategy correction (it is a COCOBOD paper with a cover dated June 2023, posted by the Ministry of Finance in October 2024, not a Ministry of Finance document), and the Stata folder.
