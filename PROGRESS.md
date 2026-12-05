@@ -4,6 +4,8 @@
 
 The Capstone 390 proposal as submitted on 4 December 2026 (PDF, Word document and Overleaf zip) is kept unchanged in `submitted/2026-12-04 Capstone 390 Proposal/`. Later revisions go in `proposal/`; compare against this folder to see what changed since submission.
 
+The submitted version is now the working version: `proposal/main.tex` is the submitted Overleaf main.tex (the other Overleaf files were already identical), and the three `handover/Capstone Proposal ...` files are the submitted PDF, Word document and Overleaf zip. The Word file was edited by hand after the PDF, so do not regenerate it with `proposal/make_word.py` without checking the differences first. The Stata files and Excel workbooks are unchanged.
+
 ## 4 December 2026: rebuilt after the local folder was lost; proposal revised to Professor Mazumder's minutes
 
 The local project folder disappeared on 3 December 2026 (cause unknown; not removed by any script). The repository was cloned again from GitHub (e45d015) and everything made after that commit was rebuilt: the .venv, the census PDFs and NADMO database (src/regional_context.py), the Turnaround Strategy correction (it is a COCOBOD paper with a cover dated June 2023, posted by the Ministry of Finance in October 2024, not a Ministry of Finance document), and the Stata folder.

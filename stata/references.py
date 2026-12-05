@@ -153,6 +153,10 @@ REFS = {
     "NEWS_BILL2026": (
         "Ghana News Agency. (2026, July 31). Parliament passes Ghana COCOBOD Bill to strengthen cocoa sector regulation. https://gna.org.gh/2026/07/parliament-passes-ghana-cocobod-bill-to-strengthen-cocoa-sector-regulation/",
         "https://gna.org.gh/2026/07/parliament-passes-ghana-cocobod-bill-to-strengthen-cocoa-sector-regulation/", "Ghana News Agency (2026)"),
+    # ---------------- Soka University of America ------------------------------------------
+    "SUA_CAL": (
+        "Soka University of America. (n.d.). Academic calendar. University Catalog. Retrieved December 4, 2026, from https://catalog.soka.edu/academic-calendar",
+        "https://catalog.soka.edu/academic-calendar", "Soka University of America (n.d.), Academic calendar"),
     # ---------------- Generative AI ---------------------------------------------------------
     "AI": (
         "Anthropic. (2026). Claude (Opus 5.5 version) [Large language model]. https://claude.ai",

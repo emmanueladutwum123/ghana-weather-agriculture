@@ -1,17 +1,6 @@
 % ============================================================================
 % SBS Capstone 390 Proposal, Emmanuel Adutwum, Soka University of America
-% Template: Springer Nature LaTeX template (sn-jnl), as in my SVR paper.
-%
-% AUTHORSHIP NOTE
-% This is a draft prepared with an AI assistant (Claude, Anthropic) from my
-% meeting notes with Professor Mazumder, my data and the sources in
-% references.bib. Before I submit it I rewrite each section in my own words,
-% check every number against its source, and keep the Generative AI statement
-% in the Declarations true to what I finally used. Lines marked
-% "% TODO Emmanuel:" need my own information or a decision.
-%
-% Build: Overleaf (pdfLaTeX) or tectonic. Figures and Table 3 come from
-% make_assets.py, which reads stata/data/. Word version: make_word.sh.
+% Template: Springer Nature LaTeX template (sn-jnl)
 % ============================================================================
 \documentclass[pdflatex,sn-mathphys-num]{sn-jnl}
 
@@ -34,7 +23,7 @@
 \email{eadutwum@soka.edu}
 \affil*[1]{\orgdiv{Social and Behavioral Sciences, Capstone 390 Proposal. Mentor: Professor Diya Mazumder}, \orgname{Soka University of America}, \orgaddress{\city{Aliso Viejo}, \state{California}, \country{United States}}}
 
-\abstract{Most of Ghana's cocoa is grown by small farmers, and many of them are poor. Studies of cocoa households find that a typical family earns about half of what it needs for a decent standard of living, that few farmers can borrow, and that some cannot get their beans to market on bad roads. On top of this, officials have blamed recent falls in output on the weather. This project asks how rainfall, dry months and heat affected cocoa production in Ghana's cocoa regions over the ten crop years from 2010/11 to 2019/20, and what that means for small farmers. I use cocoa purchases by region from the Ghana Cocoa Board, rainfall from the Ghana Meteorological Agency, and gridded rainfall and temperature for the monthly measures. The analysis combines a description of the farmers' situation, a description of the climate in each region, and a simple regression of production on the weather. The data are public and the study involves no human participants.}
+\abstract{Ghana sets one national farmgate price for cocoa each season, yet the amount farmers sell changes from harvest to harvest. I ask whether the cocoa regions recorded lower purchases in years with more dry months, and whether annual rainfall and extreme heat help explain that variation. Ghana Cocoa Board purchase records for six areas are matched to station rainfall and gridded weather data over ten crop years (2010/11--2019/20). Comparing each area with itself over time, I find that one more dry month is associated with roughly 2.8 percent lower purchases. This preliminary estimate is imprecise ($p=0.15$). Household studies suggest what a poor harvest can mean for families with little income or credit.}
 
 \keywords{Cocoa, Small-scale farmers, Ghana, Rainfall, Temperature, Poverty}
 
@@ -43,93 +32,97 @@
 % ============================================================================
 \section{Statement of research problem}\label{sec:problem}
 
-When I started this project I wanted to understand the small cocoa farmers in Ghana: whether they face a real problem, where it comes from, and what might help. The evidence says the problem is real. In a 2016 to 2017 survey of cocoa households, a typical male-headed household earned GHS 10,180 a year, against GHS 21,100 needed for a basic decent life in rural cocoa areas, and only 9.4 percent of these households reached that level \cite{Tyszler2018,Smith2018}. Looking across six household data sets from Ghana and C\^{o}te d'Ivoire, van Vliet and coauthors found that 30 to 58 percent of cocoa households earn a gross income below the World Bank's extreme poverty line, that poorer households have smaller farms and lower yields, and that yields are around 300 kg per hectare \cite{vanVliet2021}.
+In 2017, about 5,000 bags of cocoa sat stranded in Amenfi West because the feeder roads were impassable. Only 8.7 percent of the district's roads were paved \cite{MyJoyOnline2018}. Farmers there had grown the cocoa but could not get it to a buyer. The difference between growing and selling matters for this study, because Ghana's most consistent regional records measure how much cocoa buyers purchased.
 
-Farmers also face barriers that have little to do with how hard they work. In one study of 384 cocoa households, only a third had credit for production \cite{Boansi2024}. In Amenfi West, a leading cocoa district in the Western Region, about 5,000 bags of cocoa were stuck in 2017 because the feeder roads were impassable, and only 8.7 percent of the district's roads were tarred \cite{MyJoyOnline2018}.
-Farmers do not set their own price. The government fixes one national farmgate price each season; for 2025/26 it was GHS 51,660 per tonne, 70 percent of the export price \cite{GhanaCocoaBoard2025}, and the Ghana Cocoa Board Act, 2026, now guarantees farmers at least 70 percent of that price by law \cite{GhanaNewsAgency2026}.
+A poor season falls on households that have little to spare. In a 2016/17 Ghanaian survey, the typical male-headed cocoa household earned roughly half the local living-income benchmark \cite{Tyszler2018,Smith2018}. Six datasets from Ghana and C\^{o}te d'Ivoire put between 30 and 58 percent of cocoa households below the World Bank's extreme poverty line on gross income \cite{vanVliet2021}. Credit is scarce too: in a separate study of 384 cocoa households, only a third had production credit \cite{Boansi2024}.
 
-Weather is a further risk that farmers cannot control. COCOBOD has linked low harvests to the weather for over a decade. In 2013 its spokesman said that low rainfall would reduce the coming harvest \cite{MyJoyOnline2013}. The Ministry of Finance named harsh weather from November 2021 to January 2022 as one reason for a 34.7 percent fall in output \cite{MinistryofFinance2022}, and COCOBOD blamed the poor 2023/24 season on heavy rain followed by a severe harmattan \cite{MyJoyOnline2024a}. For a household with little savings and no credit, a bad season is hard to absorb.
+Price, at least, is fixed in advance. Each season Ghana announces one national farmgate price. For 2025/26 it was GHS 51,660 per tonne, or 70 percent of the export price \cite{GhanaCocoaBoard2025}. The 2026 Ghana Cocoa Board Act sets 70 percent as the minimum share \cite{GhanaNewsAgency2026}. With the price set for the season, a household's gross receipts from cocoa depend on the quantity it sells.
 
-The objectives of the project are to document the main issues facing small cocoa farmers, using statistics and reporting from Ghana; to describe how rainfall, dry months and temperature varied across the cocoa regions over ten crop years; and to estimate how far these weather conditions changed cocoa production. The research question is:
+Ghanaian explanations for poor harvests often turn to the weather. In 2013, a COCOBOD spokesman warned that low rainfall would reduce the coming harvest \cite{MyJoyOnline2013}. The Ministry of Finance later cited harsh weather between November 2021 and January 2022 as one reason output fell 34.7 percent \cite{MinistryofFinance2022}. COCOBOD's account of the 2023/24 season points to a different sequence: heavy rain, then a severe harmattan \cite{MyJoyOnline2024a}. Regional purchase records offer a way to check these explanations.
+
+Those records are available for ten crop years. My research question is
 
 \begin{quote}
-How did rainfall, the number of dry months and extreme heat affect cocoa production across Ghana's cocoa regions between 2010/11 and 2019/20, and what does this mean for the incomes of small-scale cocoa farmers?
+Within Ghana's cocoa regions, how did recorded purchases vary with rainfall, the number of dry months and extreme heat from 2010/11 to 2019/20? What do household studies suggest about the income implications of a poor harvest?
 \end{quote}
 
-The question fits the Social and Behavioral Sciences learning outcomes. It looks at a significant social issue, poverty among farmers who grow one of Ghana's main exports. It builds the question from a critical reading of economic and agricultural research. It uses a social science method, panel data analysis, to answer it, and it relies on public data that I cite in full.
+My objectives follow from that question. I first build a ten-year panel that matches COCOBOD purchases in each cocoa area to its rainfall, dry months and heat. Next, I estimate how purchases moved with those weather measures within each area. Finally, I set the estimates against household evidence on income, poverty and credit, to judge what a fall in recorded sales might mean for farm families.
+
+The project draws on two parts of my Social and Behavioral Sciences training. Panel data show how recorded sales changed. Research on rural poverty helps me judge why those changes might matter to farmers, since the regional data alone cannot tell me which households lost income.
+
+The work also tracks the concentration's learning outcomes. Rural poverty under a changing climate is a significant social issue (outcome 1). The literature review weighs studies that disagree about how much weather drives yields (outcome 2), and my question grows out of that agronomic and poverty research (outcome 3). I answer it with a standard social science method, a fixed-effects panel (outcome 4). The written paper and final presentation are where I communicate the results (outcome 5), and keeping every estimate traceable to its source, while reporting weak or unexpected results, is part of practicing social science responsibly (outcome 6).
 
 % ============================================================================
 \section{Literature review}\label{sec:lit}
 
 \subsection{The incomes of cocoa farmers}
-The living income studies set a benchmark for what a household needs and compare it with what cocoa households earn \cite{Smith2018,Tyszler2018}. They find a large gap for most households, though larger farms close much of it. van Vliet and coauthors show that raising yields does more for the poorest households than raising the price, because the poorest farm small plots with low yields \cite{vanVliet2021}. Studies of individual communities add the reasons. Boansi and coauthors find that credit raises yields and net income, but that most farmers have none \cite{Boansi2024}. Agyeman-Boaten finds that poverty among cocoa households is linked to access to health care, farm inputs and credit, household size and the age of the household head \cite{AgyemanBoaten2024}. Wessel and Quist-Wessel review how West African cocoa production has developed \cite{Wessel2015}. These studies explain why farmers are poor, but they look at one point in time and say little about the weather.
+Income figures mean more against a local benchmark. In rural cocoa-growing areas in 2016/17, a basic but decent standard of living was estimated to cost GHS 21,100 a year. The typical male-headed cocoa household earned GHS 10,180, about 52 percent short of that, and only 9.4 percent reached the benchmark \cite{Smith2018,Tyszler2018}.
+
+Households paid the same price can still fare differently, and farm size and yield are part of the reason. In van Vliet and coauthors' data, poorer households farmed smaller plots and got lower yields. For the poorest, their analysis found larger gross-income gains from raising yields than from raising prices \cite{vanVliet2021}. Access to credit varies as well \cite{Boansi2024}. Agyeman-Boaten ties poverty among cocoa households to access to health care, inputs and credit, and to household size and the age of the household head \cite{AgyemanBoaten2024}. Wessel and Quist-Wessel set Ghana's experience within the longer history of West African cocoa production \cite{Wessel2015}.
 
 \subsection{How cocoa responds to weather}
-Cocoa is sensitive to dry seasons. Agronomists count a month with less than 100 mm of rain as dry for cocoa \cite{Wood2001,Schroth2017}, and a review of cocoa physiology finds that water shortage causes large losses \cite{Lahive2019}. In Ghana, Ali found that rainfall in some months raised yields and in others lowered them, so the timing of rain matters as much as the total \cite{Ali1969}. In a field study in Ghana's forest-savanna transition zone, the extreme drought of 2015/16 killed many of the cocoa plants, especially those under shade trees \cite{Abdulai2018}. Too much rain can also hurt: across producing countries, Albright and coauthors find that heavy rain during flowering and early pod growth is the main weather cause of yield losses \cite{Albright2026}. Not every study finds a strong effect. On 23 Ghanaian farms observed for four years, year-to-year weather did not significantly change yields, which suggests that farm care matters too \cite{Asitoakor2022}.
+For a cocoa tree, when the rain falls can matter as much as how much falls. In Ghana, Ali found that the relationship between rainfall and yield changed sign depending on the month \cite{Ali1969}. Heavy rain during flowering and early pod growth has been linked to yield losses across producing countries \cite{Albright2026}. At the other extreme, many cocoa plants died during the 2015/16 drought in Ghana's forest-savanna transition zone, particularly under shade trees \cite{Abdulai2018}. A review of cocoa physiology also documents losses under water stress \cite{Lahive2019}. I therefore count months with less than 100 mm of rain, a threshold used in cocoa agronomy \cite{Wood2001,Schroth2017}. Not all of the variation is weather, though. In a four-year study of 23 Ghanaian farms, year-to-year weather had no statistically significant relationship with yields \cite{Asitoakor2022}.
 
 \subsection{Climate change and agriculture in Ghana, Africa and elsewhere}
-Ghana Meteorological Agency records show rising temperatures and falling rainfall across Ghana's ecological zones \cite{AsareNuamah2019}, a review of Ghanaian studies projects more of both \cite{Asante2015}, and cocoa farmers describe the same changes \cite{Ameyaw2018}. In northern Ghana, poor rainfall lowers household welfare, especially where markets work badly \cite{Boansi2021}. Across Africa, Schlenker and Lobell estimate that warming will cut production of the main food crops by 8 to 22 percent by mid-century \cite{Schlenker2010}. Worldwide, Ortiz-Bobea and coauthors estimate that climate change has already reduced farm productivity by about 21 percent since 1961, and by more in warm regions such as Africa \cite{OrtizBobea2021}. Studies of the future find that parts of Ghana's cocoa belt will become less suitable, with the drier northern edge most at risk \cite{Laderach2013,Schroth2016}. The methods I follow come from this literature: comparing the same place in different years \cite{Dell2014} and measuring heat as degree days above a threshold \cite{Schlenker2009}.
+Station records across Ghana's ecological zones show warming and declining rainfall \cite{AsareNuamah2019}. Other work covers climate projections for Ghana \cite{Asante2015} and what cocoa farmers themselves say about changing conditions \cite{Ameyaw2018}. For cocoa, the projections single out the drier northern edge of the cocoa belt as especially vulnerable \cite{Laderach2013,Schroth2016}. In northern Ghana, poor rainfall has also been linked to lower household welfare, more so where markets work poorly \cite{Boansi2021}.
 
-\subsection{What is missing}
-The farmer studies explain poverty but not the role of weather, and the weather studies either pool many countries or project the future. I have not found a study that uses Ghana's own regional cocoa records to show how weather changed production region by region in recent years, and links that to what small farmers earn. This project tries to do that for the decade from 2010/11 to 2019/20.
+\subsection{Contribution of this study}
+Studies over longer horizons estimate that warming could cut production of major African food crops by 8 to 22 percent by mid-century \cite{Schlenker2010}, and that global agricultural productivity since 1961 is roughly 21 percent lower than in a world without climate change \cite{OrtizBobea2021}. My question is narrower: one crop over a shorter period. Albright and coauthors use historical district records to examine rainfall extremes and cocoa yields in Ghana \cite{Albright2026}. I instead take recorded purchases in six COCOBOD areas \cite{GhanaCocoaBoardnde} and ask whether sales moved with the weather from one crop year to the next. Two established methods carry the analysis: comparing a place with itself over time \cite{Dell2014} and measuring exposure to heat above a threshold \cite{Schlenker2009}.
 
 % ============================================================================
 \section{Methodology}\label{sec:method}
 
-The project has three parts.
+Household studies and regional records answer different parts of the question.
 
-The first part documents the issues small farmers face. I collect statistics and quotes from studies, government documents and Ghanaian news on income, poverty, credit, roads and markets, land and the cocoa price, and I compare reported incomes with the living income benchmark and the poverty line \cite{Tyszler2018,vanVliet2021}. Table~\ref{tab:farmers} lists the main facts found so far.
+On the household side, I compare reported incomes with the living-income benchmark and the extreme poverty line that each study uses \cite{Tyszler2018,vanVliet2021}. I also review Ghanaian government documents and news reporting on land, credit, roads, markets and the farmgate price. Table~\ref{tab:farmers} collects what I have found so far.
 
-The second part describes the data. For each of the six areas for which the Ghana Cocoa Board (COCOBOD) reports cocoa purchases, and each crop year from 2010/11 to 2019/20, I describe production, rainfall, the number of dry months, maximum and minimum temperature and heat degree days (Table~\ref{tab:desc}, Figures~\ref{fig:production} and \ref{fig:climate}). A crop year runs from October to September.
+The regional analysis follows six COCOBOD areas over ten October--September crop years. Most recorded purchases come from the west: the combined Western and Western North area accounts for 52 percent, against 18 percent for Ashanti (Table~\ref{tab:desc}). Figures~\ref{fig:production} and~\ref{fig:climate} trace purchases and weather over time.
 
-The third part estimates the link between weather and production with a simple panel regression:
+I estimate the following relationship for area $a$ in crop year $t$.
 \begin{equation}
 \ln P_{at} = \alpha_a + \beta_1\, \mathit{Rain}_{at} + \beta_2\, \mathit{Dry}_{at} + \beta_3\, \mathit{HDD}_{at} + \varepsilon_{at},
 \label{eq:main}
 \end{equation}
-where $P_{at}$ is cocoa purchased in area $a$ in crop year $t$, $\mathit{Rain}$ is annual rainfall, $\mathit{Dry}$ is the number of months with less than 100 mm of rain, and $\mathit{HDD}$ is heat degree days above 30\,\textdegree{}C \cite{Schlenker2009}. The area effects $\alpha_a$ compare each area only with itself in other years, so lasting differences between areas, such as soil or farm size, do not drive the results \cite{Dell2014}. I will run it in Stata \cite{StataCorp2025}. With six areas and ten years there are 60 observations, so the estimates will be imprecise and I will read them as a first look rather than a final answer. I will also check whether the results change when I use the gridded rainfall instead of the station rainfall, or add last year's weather.
+where $P_{at}$ is the quantity of cocoa purchased. Rainfall enters in units of 100 mm, $\mathit{Dry}$ counts months with less than 100 mm of rain, and $\mathit{HDD}$ measures heat degree days above 30\,\textdegree{}C \cite{Schlenker2009}. Area fixed effects ($\alpha_a$) absorb persistent differences between places, such as soil conditions \cite{Dell2014}, so the coefficients describe how purchases move as the weather changes within an area. The model does not account for other changes over time that may also influence purchases, such as changes in the area under cocoa. I estimate it in Stata \cite{StataCorp2025}. I will then check how much the estimates move when gridded rainfall replaces station totals and when the previous year's weather is added.
 
-Table~\ref{tab:reg} reports a first run of Equation~\ref{eq:main}, with standard errors clustered by area. None of the three weather variables is statistically significant at the usual 5 percent level. The dry months coefficient has the sign I expected: one more dry month in a crop year goes with about 2.9 percent lower purchases in that area, but the p-value is 0.15. Rainfall and heat show no clear effect, and the three variables together explain only about 9 percent of the year-to-year change within areas. With six areas the standard errors are themselves uncertain, so I treat this table as a starting point to discuss with my mentor, not as a finding.
-% TODO Emmanuel: confirm the model with Professor Mazumder before running it.
+In the preliminary regression, one additional dry month is associated with about 2.8 percent lower purchases, holding annual rainfall and heat exposure constant (Table~\ref{tab:reg}). The estimate is uncertain ($p=0.15$), and so are the coefficients on rainfall and heat. Together the three variables explain about 9 percent of the variation within areas. The panel has 60 observations, but the standard errors are clustered across just six areas, so I place limited weight on the reported $p$-values.
 
 % ============================================================================
 \section{Data sources}\label{sec:data}
 
-All data are public. I use Ghanaian institutions first and international sources only where no Ghanaian series exists (Table~\ref{tab:sources}).
+Table~\ref{tab:sources} lists the sources and the years and geographic units each covers.
 
-Cocoa production comes from COCOBOD's table of regional cocoa purchases \cite{GhanaCocoaBoardnde}. Figure~\ref{fig:cocobod} shows part of that table as it appears on the COCOBOD website. Purchases are the graded cocoa bought from farmers, so they leave out beans smuggled across the border. COCOBOD publishes six areas: the old Western Region (which it labels Western North), Ashanti, Brong Ahafo (now Bono, Bono East and Ahafo), Eastern, Central and Volta, which I assume includes Oti (Figure~\ref{fig:map}). Its regional table ends in 2019/20, which is why the study covers 2010/11 to 2019/20; national figures for later years come from government documents \cite{MinistryofFinance2021b,MinistryofFinance2022,GhanaCocoaBoard2024,StateInterestsandGovernanceAuthoritynd,MinistryofFinance2026}.
+COCOBOD records the weight of graded beans purchased in each reporting area \cite{GhanaCocoaBoardnde}, so beans sold outside official channels, including those smuggled across the border, never enter these totals. Figure~\ref{fig:cocobod} reproduces part of the original table. The regional series ends in 2019/20, and I use the ten crop years up to that point. Later national totals come from government documents \cite{MinistryofFinance2021b,MinistryofFinance2022,GhanaCocoaBoard2024,StateInterestsandGovernanceAuthoritynd,MinistryofFinance2026}.
 
-Rainfall comes from the Ghana Meteorological Agency, as published by the Ministry of Food and Agriculture for the ten pre-2019 regions \cite{MinistryofFoodandAgriculture2018,MinistryofFoodandAgriculture2019,MinistryofFoodandAgriculture2020,MinistryofFoodandAgriculture2021}. These regions match COCOBOD's six areas exactly. Because the Ministry publishes only annual totals, I use the CHIRPS gridded rainfall for the monthly average and the count of dry months \cite{Funk2015,ClimateHazardsCenternd}, and the NOAA CPC data for daily maximum and minimum temperature \cite{NOAAPhysicalSciencesLaboratorynd}, averaged over each region's outline \cite{Runfola2020}. Regional characteristics, including population, education, employment and ethnic background, come from the 2021 Population and Housing Census \cite{GhanaStatisticalService2021a,GhanaStatisticalService2021b,GhanaStatisticalService2021c}, and land area from the Ministry of Food and Agriculture \cite{MinistryofFoodandAgriculture2021}.
+Purchases are matched to weather on the pre-2019 boundaries of Western, Ashanti, Brong Ahafo, Eastern, Central and Volta (Figure~\ref{fig:map}). I treat COCOBOD's Western North column as covering the former Western Region, combine Bono, Bono East and Ahafo to reconstruct Brong Ahafo, and assume the Volta series includes Oti. The Ministry of Food and Agriculture publishes annual Ghana Meteorological Agency rainfall totals for the older regions \cite{MinistryofFoodandAgriculture2018,MinistryofFoodandAgriculture2019,MinistryofFoodandAgriculture2020,MinistryofFoodandAgriculture2021}, but they follow the calendar year, not the October--September crop year. Monthly CHIRPS data close that gap. From them I count dry months and build rainfall totals for the crop year itself \cite{Funk2015,ClimateHazardsCenternd}. For temperature, I average NOAA CPC daily maximum and minimum readings \cite{NOAAPhysicalSciencesLaboratorynd} over the regional boundaries \cite{Runfola2020}. Regional demographic and employment characteristics come from the 2021 census \cite{GhanaStatisticalService2021a,GhanaStatisticalService2021b,GhanaStatisticalService2021c}, and land area from the Ministry \cite{MinistryofFoodandAgriculture2021}.
 
-Data on individual farmers, such as land size, output and soil, are not published by region. Three Ghana Statistical Service surveys hold them: the Ghana Census of Agriculture 2017/18 \cite{GhanaStatisticalService2018}, the Ghana Living Standards Survey Round 7 \cite{GhanaStatisticalServicenda} and the Annual Household Income and Expenditure Survey \cite{GhanaStatisticalServicendb}. I will apply for access through the GSS and FAO microdata catalogues. I also draw on COCOBOD's news pages and annual reports \cite{GhanaCocoaBoardndd} and on Ghanaian newspapers.
+What regional totals cannot do is link a particular farm's land or output to its household's income. For that, I will apply through the GSS and FAO microdata catalogues for access to the 2017/18 Ghana Census of Agriculture \cite{GhanaStatisticalService2018}, the seventh Ghana Living Standards Survey \cite{GhanaStatisticalServicenda} and the Annual Household Income and Expenditure Survey \cite{GhanaStatisticalServicendb}. COCOBOD reports and news releases help with reading the purchase series \cite{GhanaCocoaBoardndd}.
 
-I process the data in Python \cite{McKinney2010,Hunter2007} and store them as Stata datasets in which every variable carries its source and full reference. The code for this was written with the help of an AI assistant \cite{Anthropic2026}; the Declarations describe how. An Excel workbook with the same ten years, and the source of every sheet, accompanies this proposal.
+I use Python to prepare the data and figures \cite{McKinney2010,Hunter2007}. The Stata files record the source of each variable, and the companion Excel workbook identifies the source for each sheet. The declarations describe how I used AI assistance in this work \cite{Anthropic2026}.
 
 % ============================================================================
 \section{Ethics}\label{sec:ethics}
 
-The analysis uses published, aggregate data on regions and seasons, so it involves no research participants and no private information. If I later decide to interview farmers, that would be research with human participants, and I would first ask the Soka University of America Institutional Review Board whether an application is needed.
-% TODO Emmanuel: confirm with Professor Mazumder or the IRB office that no IRB application is needed for this plan.
-The other ethical duties are honesty about sources and results. I cite every data set, document and news report; I keep the original files and code so that each number can be traced; and I report all the results I estimate, including those that do not support my expectations. Where a government website gives no licence for reuse, I share my own derived tables but not the original files. I describe my use of generative AI in the Declarations.
+This project does not require SUA IRB approval. It relies on public regional totals, published household studies and the anonymized survey microdata I will request from the GSS and FAO catalogues. I will not interview or survey anyone, and I will not collect personal information. If the project later grows to include interviews with farmers, I would apply to Soka's Institutional Review Board before contacting anyone.
+I keep the original data and code so readers can trace each reported estimate. I will report results even when the relationship is weak or goes against what I expected. For government sources without a stated reuse licence, I will distribute the tables I derive and direct readers to the original source files.
 
 % ============================================================================
 \section{Project timeline}\label{sec:timeline}
 
-Table~\ref{tab:timeline} gives the plan. The data for the ten years are already assembled.
-% TODO Emmanuel: replace the week numbers with the 2027 winter block and spring semester dates.
+The ten-year dataset is assembled and the preliminary model estimated. The winter block goes to the regional descriptions and the household evidence. In spring I will finalize the model with my mentor and write up the results. Because the project does not need IRB approval, the timeline has no IRB submission step. Table~\ref{tab:timeline} follows Soka's 2026--27 academic calendar \cite{SokaUniversityofAmericand}.
 
 \begin{table}[!htbp]
 \caption{Project timeline}\label{tab:timeline}
-\begin{tabularx}{\textwidth}{P{3.4cm}L}
+\begin{tabularx}{\textwidth}{P{4.2cm}L}
 \toprule
 Period & Objectives \\
 \midrule
-Fall 2026 (done) & Topic, data sources, ten-year data set in Stata and Excel, proposal \\
-Winter block 2027 & Write up the farmers' issues; describe production and climate by region; apply for access to farm-level survey data \\
-Spring, weeks 1 to 4 & Agree the final model with my mentor, building on the first run in Table~\ref{tab:reg}; check the results with other rainfall measures \\
-Spring, weeks 5 to 9 & Write the results; compare production changes with farmers' incomes \\
-Spring, weeks 10 to 14 & Full draft of the paper; revise after my mentor's comments \\
-End of spring semester & Final paper and presentation \\
+Fall 2026 (done; proposal due 4 December 2026) & Topic, data sources, ten-year data set in Stata and Excel, first regression, proposal \\
+Winter block, 11 January to 3 February 2027 & Write up the issues facing small cocoa farmers; describe production and climate by region; apply for access to the farm-level survey data \\
+Spring, 8 February to 5 March 2027 & Agree the final model with my mentor, building on the first run in Table~\ref{tab:reg}; run it and check the results with other rainfall measures \\
+Spring, 8 March to 9 April 2027 (spring break 22 to 26 March) & Write the results; compare the changes in production with what farmers earn \\
+Spring, 12 April to 17 May 2027 & Full draft of the paper by 30 April; revise after my mentor's comments by the last day of instruction, 17 May \\
+Final examination week, 19 to 25 May 2027 & Submit the final paper and give the presentation, on the dates set by the concentration \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -137,22 +130,23 @@ End of spring semester & Final paper and presentation \\
 % ============================================================================
 \section{Budget}\label{sec:budget}
 
-The data are free. The budget covers software and printing within the \$250 limit (Table~\ref{tab:budget}).
-% TODO Emmanuel: fill in the costs. My Stata licence expired on 13 September 2026; check whether Soka provides one.
+I budget \$180 of the \$250 available (Table~\ref{tab:budget}). Of this, \$100 is held back for additional station data, since the Ghana Meteorological Agency's request page does not say whether it charges a fee. The other \$80 covers estimated printing and binding. My existing Stata licence runs through September 2027.
 
 \begin{table}[!htbp]
 \caption{Budget}\label{tab:budget}
-\begin{tabularx}{\textwidth}{LP{2.8cm}}
+\begin{tabularx}{\textwidth}{LP{2.6cm}}
 \toprule
 Item & Cost (US\$) \\
 \midrule
 Data from COCOBOD, the Ministry of Food and Agriculture, the Ghana Statistical Service, CHIRPS and NOAA & 0 \\
-Access to farm-level survey data (GSS, FAO) & 0 \\
-Stata licence, if Soka does not provide one & to confirm \\
+Access to farm-level survey data (GSS and FAO microdata catalogues) & 0 \\
+Stata 19.5 licence (already renewed, valid to September 2027) & 0 \\
 Overleaf (free plan) & 0 \\
-Printing of the final paper and poster & to confirm \\
+Reserve for Ghana Meteorological Agency station data, if a fee is charged & 100 \\
+Printing of the presentation poster (estimate) & 60 \\
+Printing and binding of the final paper (estimate) & 20 \\
 \midrule
-Total & up to 250 \\
+Total & 180 \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -209,12 +203,12 @@ Region outlines & geoBoundaries \cite{Runfola2020} & 16 regions & International 
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=\textwidth]{figures/cocobod_purchases_table.png}
-\caption{COCOBOD's table of regional cocoa purchases (tonnes), crop years 2011/12 to 2019/20, as published on the Ghana Cocoa Board website. Screenshot taken by the author on 4 December 2026 from \url{https://cocobod.gh/cocoa-purchases}. Source: Ghana Cocoa Board \cite{GhanaCocoaBoardnde}. The column labelled Western North covers the whole pre-2019 Western Region, and Western South is not reported; this table is the production data in Table~\ref{tab:desc} and Figure~\ref{fig:production}.}
+\caption{COCOBOD's table of regional cocoa purchases (tonnes), crop years 2011/12 to 2019/20, as published on the Ghana Cocoa Board website. Screenshot taken by the author on 4 December 2026 from \url{https://cocobod.gh/cocoa-purchases}. Source: Ghana Cocoa Board \cite{GhanaCocoaBoardnde}. The column labelled Western North covers the whole pre-2019 Western Region, and Western South is not reported. This table is the source of the production data in Table~\ref{tab:desc} and Figure~\ref{fig:production}.}
 \label{fig:cocobod}
 \end{figure}
 
 \begin{table}[!htbp]
-\caption{First run of the fixed-effects regression of cocoa production on weather, crop years 2010/11 to 2019/20}\label{tab:reg}
+\caption{Preliminary fixed-effects estimates for regional cocoa purchases, crop years 2010/11 to 2019/20}\label{tab:reg}
 \footnotesize
 \input{tables/regression.tex}
 \par\smallskip
@@ -250,8 +244,7 @@ I thank my mentor, Professor Diya Mazumder, for her guidance at each of our meet
 
 \section*{Declarations}
 
-\textbf{Use of generative AI.} I used Claude (Opus 5.5 version), a large language model by Anthropic \cite{Anthropic2026}, in November and December 2026. It wrote the Python code that downloads, cleans and combines the data and draws the figures, and the Stata do-files that attach the sources to each variable and run the regression in Table~\ref{tab:reg}; the regression itself was estimated by Stata on my computer. It also helped me find sources and check them against Crossref and the original documents, and it drafted text from my notes, which I then rewrote in my own words. I checked every number and reference against its source and I am responsible for the content. The tool is listed in the references, following the APA Style guidance on citing generative AI.
-% TODO Emmanuel: make this statement match exactly what I did, following Professor Mazumder's and Soka's rules on AI.
+\textbf{Use of generative AI.} In November and December 2026, I used Anthropic's Claude (Opus 5.5) \cite{Anthropic2026} to draft text from my notes, revise its prose, locate sources and assist with reference checks. Claude wrote Python code for data preparation and figures, and Stata do-files for documenting variables and estimating the regression in Table~\ref{tab:reg}. I ran the regression in Stata on my computer. I used ChatGPT to review and revise the proposal's prose. I am responsible for verifying the sources, numerical claims and interpretation in the final paper.
 
 \textbf{Data availability.} Data, code and the Stata files are at \url{https://github.com/emmanueladutwum123/ghana-weather-agriculture}.
 
